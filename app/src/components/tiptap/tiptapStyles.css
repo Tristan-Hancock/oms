@@ -1,0 +1,162 @@
+.tiptap-editor-content {
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    border-top-right-radius: 0px;
+    border-top-left-radius: 0px;
+    padding: 10px;
+
+
+}
+
+.tiptap-editor-content .ProseMirror {
+    min-height: 200px;
+
+    >p {
+        margin-bottom: 0.75em;
+    }
+}
+
+.tiptap-editor-content .ProseMirror-focused {
+    outline: none;
+}
+
+.tiptap-editor-content .ProseMirror[contenteditable="false"] {
+    min-height: unset;
+}
+
+.tiptap-editor-content.compact .ProseMirror {
+    min-height: unset;
+}
+
+.tiptap-editor-content.no-border {
+    border: 0px;
+    border-radius: 0px;
+    padding: 0px;
+}
+
+.menu-bar {
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    padding: 5px;
+    border-bottom-left-radius: 0%;
+    border-bottom-right-radius: 0%;
+    border-bottom: 0px;
+}
+
+
+/* Basic editor styles */
+.tiptap {
+    margin: 0.5rem 0;
+}
+
+.tiptap>*+* {
+    margin-top: 0.75em;
+}
+
+.tiptap ul,
+.tiptap ol {
+    padding: 0 1rem;
+}
+
+.tiptap h1,
+.tiptap h2,
+.tiptap h3,
+.tiptap h4,
+.tiptap h5,
+.tiptap h6 {
+    line-height: 1.1;
+}
+
+.tiptap code {
+    background-color: rgba(#616161, 0.1);
+    color: #616161;
+}
+
+.tiptap pre {
+    background: #0D0D0D;
+    color: #FFF;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+
+    code {
+        color: inherit;
+        padding: 0;
+        background: none;
+        font-size: 0.8rem;
+    }
+}
+
+.tiptap img {
+    max-width: 100%;
+    height: auto;
+}
+
+.tiptap blockquote {
+    padding-left: 1rem;
+    border-left: 2px solid rgba(#0D0D0D, 0.1);
+}
+
+.tiptap hr {
+    border: none;
+    border-top: 2px solid rgba(#0D0D0D, 0.1);
+    margin: 2rem 0;
+}
+
+.tiptap table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+.tiptap table td,
+.tiptap table th {
+    min-width: 1em;
+    border: 2px solid #ced4da;
+    padding: 3px 5px;
+    vertical-align: top;
+    box-sizing: border-box;
+    position: relative;
+
+    >* {
+        margin-bottom: 0;
+    }
+}
+
+.tiptap table th {
+    font-weight: bold;
+    text-align: left;
+    background-color: #f1f3f5;
+}
+
+.tiptap table .selectedCell:after {
+    z-index: 2;
+    position: absolute;
+    content: "";
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background: rgba(200, 200, 255, 0.4);
+    pointer-events: none;
+}
+
+.tiptap table .column-resize-handle {
+    position: absolute;
+    right: -2px;
+    top: 0;
+    bottom: -2px;
+    width: 4px;
+    background-color: #adf;
+    pointer-events: none;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+}
+
+.resize-cursor {
+    cursor: ew-resize;
+    cursor: col-resize;
+}

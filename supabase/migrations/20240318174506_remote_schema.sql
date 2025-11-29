@@ -1,0 +1,208 @@
+set check_function_bodies = off;
+
+CREATE OR REPLACE FUNCTION private.send_retouching_mail(order_id bigint)
+ RETURNS void
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+AS $function$
+DECLARE
+    template_content TEXT;
+    template_subject TEXT;
+    payload JSONB;
+    order_data RECORD;
+    template_name text;
+    retoucher RECORD;
+BEGIN
+    -- Get the email, first name, last name, and due date associated with the order
+    SELECT *
+    INTO order_data
+    FROM orders o
+    JOIN customers c ON o.customer_id = c.id
+    WHERE o.id = order_id;
+
+    -- Create the template_name using order_data.surface_type and order_data.file_type
+    template_name := 'email_retouch_' || order_data.surface_type || '_' || order_data.file_type;
+
+    SELECT t.content, t.subject
+    INTO template_content, template_subject
+    FROM templates t
+    WHERE t.name = template_name;
+
+    -- Loop through each retoucher
+    FOR retoucher IN SELECT * FROM retouchers LOOP
+        payload := jsonb_build_object(
+            'order_id', order_data.id,
+            'created_at', TO_CHAR(order_data.created_at,'MM/DD/YYYY'),
+            'placed', TO_CHAR(order_data.placed,'MM/DD/YYYY'),
+            'checked_in',TO_CHAR(order_data.checked_in,'MM/DD/YYYY'),
+            'due', TO_CHAR(order_data.due,'MM/DD/YYYY'),
+            'status', order_data.status, 
+            'portfolio_url',order_data.portfolio_url,
+            'n_shots',order_data.n_shots,
+            'return_shipment',order_data.return_shipment, 
+            'c_first_name', order_data.first_name,
+            'c_last_name', order_data.last_name,
+            'c_email', order_data.email,
+            'c_org',order_data.org,
+            'retoucher_name', retoucher.name,
+            'retoucher_email', retoucher.email,
+            'n_images', order_data.n_images
+        );
+        INSERT INTO public.email_queue ("to", order_id, customer_id, subject, content, data, status, retry_count)
+        VALUES (retoucher.email, order_id, order_data.customer_id, template_subject, template_content, payload, 'pending', 0);
+    END LOOP;
+END;
+$function$
+;
+
+CREATE OR REPLACE FUNCTION private.order_status_change()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+AS $function$BEGIN
+  IF NEW.status = 'Awaiting Precheck' AND OLD.status = 'Awaiting Shipment' THEN
+    PERFORM private.send_order_template_mail(NEW.id, 'email_shipment_arrived');
+  ELSIF NEW.status = 'Awaiting Customer Approval' AND OLD.status = 'In Retouching' THEN
+    PERFORM private.send_order_template_mail(NEW.id,'email_order_ready');
+    PERFORM private.send_order_template_mail(NEW.id,'email_return_shipment');
+  ELSIF NEW.status = 'Awaiting Customer Approval' AND OLD.status = 'In Revision' THEN
+    PERFORM private.send_order_template_mail(NEW.id,'email_order_ready');
+    PERFORM private.send_order_template_mail(NEW.id,'email_return_shipment');
+  ELSIF NEW.status = 'Closed' AND OLD.status = 'Awaiting Customer Approval' THEN
+    PERFORM private.send_order_template_mail(NEW.id,'email_status_change');
+  ELSEIF NEW.status = 'In Retouching' AND OLD.status = 'In Photography' THEN
+    PERFORM private.send_retouching_mail(NEW.id);
+  END IF;
+  RETURN NEW;
+END;$function$
+;
+
+CREATE OR REPLACE FUNCTION private.send_order_template_mail(order_id bigint, template_name text)
+ RETURNS void
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+AS $function$DECLARE
+    template_content TEXT;
+    template_subject TEXT;
+    payload JSONB;
+    order_data RECORD;
+BEGIN
+    -- Get the email, first name, last name, and due date associated with the order
+    SELECT *
+    INTO order_data
+    FROM orders o
+    JOIN customers c ON o.customer_id = c.id
+    WHERE o.id = order_id;
+
+    -- Get the content and subject of the template
+    SELECT t.content, t.subject
+    INTO template_content, template_subject
+    FROM templates t
+    WHERE t.name = template_name;
+
+    
+    -- Prepare the data
+    payload := jsonb_build_object(
+        'order_id', order_data.id,
+        'created_at', TO_CHAR(order_data.created_at,'MM/DD/YYYY'),
+        'placed', TO_CHAR(order_data.placed,'MM/DD/YYYY'),
+        'checked_in',TO_CHAR(order_data.checked_in,'MM/DD/YYYY'),
+        'due', TO_CHAR(order_data.due,'MM/DD/YYYY'),
+        'status', order_data.status, 
+        'portfolio_url',order_data.portfolio_url,
+        'n_shots',order_data.n_shots,
+        'return_shipment',order_data.return_shipment, 
+        'n_images', order_data.n_images,
+        'c_first_name', order_data.first_name,
+        'c_last_name', order_data.last_name,
+        'c_email', order_data.email,
+        'c_org',order_data.org
+    );
+
+    -- Insert into the email_queue table
+    INSERT INTO public.email_queue ("to", order_id, customer_id, subject, content, data, status, retry_count)
+    VALUES (order_data.email, order_id, order_data.customer_id, template_subject, template_content, payload, 'pending', 0);
+END;$function$
+;
+
+
+create table "public"."retouchers" (
+    "id" bigint generated by default as identity not null,
+    "created_at" timestamp with time zone not null default now(),
+    "email" text,
+    "name" text
+);
+
+
+alter table "public"."retouchers" enable row level security;
+
+alter table "public"."orders" add column "file_type" text;
+
+alter table "public"."orders" add column "n_images" bigint;
+
+alter table "public"."orders" add column "surface_type" text;
+
+CREATE UNIQUE INDEX retouchers_pkey ON public.retouchers USING btree (id);
+
+alter table "public"."retouchers" add constraint "retouchers_pkey" PRIMARY KEY using index "retouchers_pkey";
+
+grant delete on table "public"."retouchers" to "anon";
+
+grant insert on table "public"."retouchers" to "anon";
+
+grant references on table "public"."retouchers" to "anon";
+
+grant select on table "public"."retouchers" to "anon";
+
+grant trigger on table "public"."retouchers" to "anon";
+
+grant truncate on table "public"."retouchers" to "anon";
+
+grant update on table "public"."retouchers" to "anon";
+
+grant delete on table "public"."retouchers" to "authenticated";
+
+grant insert on table "public"."retouchers" to "authenticated";
+
+grant references on table "public"."retouchers" to "authenticated";
+
+grant select on table "public"."retouchers" to "authenticated";
+
+grant trigger on table "public"."retouchers" to "authenticated";
+
+grant truncate on table "public"."retouchers" to "authenticated";
+
+grant update on table "public"."retouchers" to "authenticated";
+
+grant delete on table "public"."retouchers" to "service_role";
+
+grant insert on table "public"."retouchers" to "service_role";
+
+grant references on table "public"."retouchers" to "service_role";
+
+grant select on table "public"."retouchers" to "service_role";
+
+grant trigger on table "public"."retouchers" to "service_role";
+
+grant truncate on table "public"."retouchers" to "service_role";
+
+grant update on table "public"."retouchers" to "service_role";
+
+create policy "Full Access to Admin"
+on "public"."retouchers"
+as permissive
+for all
+to authenticated
+using ((get_my_claim('userrole'::text) = '"admin"'::jsonb))
+with check ((get_my_claim('userrole'::text) = '"admin"'::jsonb));
+
+
+create policy "Read access to photographers"
+on "public"."retouchers"
+as permissive
+for select
+to authenticated
+using ((get_my_claim('userrole'::text) = '"photographer"'::jsonb));
+
+
+

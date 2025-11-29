@@ -1,0 +1,512 @@
+name,invoice_no,project,status,return_shipment,fulfilled,close_noticed,Return Shipping Notification,n_shots,email,tags,Text,People,Item ID (auto generated)
+Jen Peñaflor,000004-001,Full Circle Brands - 11 Shots,Closed,Keep,8/1/2023 11:44,,Update Status,,jen@fullcirclehome.com,"agency, legacy",,,4985047926
+Micheal Knott,000006-001,CJD Wholesale - 26 Shots,Closed,,8/1/2023,,Update Status,26,info@cjdwholesale.com,,,,4976821867
+Daniela Tesfaie,000007-001,"BBI, File Types",Closed,,8/17/2023,,Update Status,,daniela.tesfaie@bbicompany.com,,,,4976821865
+Jeff Venuti,000008-001,,Closed,Return,8/16/2023,,Update Status,7,jeff@bostonharbordistillery.com,"agency, legacy",,,4983463656
+Keith Gilbert,000009-002,Clear Click Software - 1 Photo,Closed,Return,9/14/2023,9/28/2023,Update Status,1,keith@clearclicksoftware.com,,,,5047603874
+Kristy Matus,000010-001,BioDermis - 18 Shots,Closed,Return,8/16/2023,,Update Status,18,kmatus@cryodose.com,,,,4983488246
+Kelly Waldren,000011-002,Old Whaling - 6 Shots,Closed,Return,8/10/2023 16:08,,Update Status,7,kelly@oldwhalingcompany.com,,,,4976821881
+Emily Baltz,000012-001,,Closed,Return,8/16/2023,,Update Status,1,emily.baltz@odacite.com,,,,4983496461
+MarQuita Jones,000013-001,Klarity Kosmetics - 1 Rush Fee,Closed,,8/3/2023,,Update Status,0,business@klaritykosmetics.com,,,,5132256508
+Mendel Eichenblatt,000014-001,Comfy Cubs - 21095,Closed,Keep,8/17/2023,,Update Status,3,info@comfycubs.com,,,,4983440775
+Kyle Duazo,000017-001,,Closed,additional shots,,,Update Status,2,kyle@coletticoffee.com,"agency, legacy",,,4976815121
+Jaclyn Benigno,000018-001,weleda - 20 shots,Closed,Keep,8/21/2023,8/28/2023,Update Status,20,jaclyn.benigno@weleda.com,,,,4976821897
+Reese Wood,000019-001,Double Wood - 10 Photos 21097,Closed,,8/16/2023,,Update Status,10,arw50452@gmail.com,"agency, legacy",,,4983587565
+Yasmin Fondeur,000020-001,yasmin - 7 shots,Closed,Return,8/21/2023,8/21/2023,Update Status,7,yasfondeur@icloud.com,,,,4976821907
+Accoutning,000021-001,SuperMouth - Test Shoot,Closed,,8/16/2023,,Update Status,1,luna.pang@supermouth.com,,,,4976821925
+AnnaBelle Yorke,000022-001,ParkerBaby,Closed,,8/16/2023,,Update Status,2,annabelle@parkerbaby.com,,,,5132256904
+Juan Carlos Baselli,000023-001,Biocide Systems - 16 Shots,Closed,Return,2/15/2024,2/22/2024,Update Status,15,jcbaselli@biocidesystems.com,,,,5674844688
+paul zimmerman,000026-001_1,,Closed,Keep,3/29/2024,4/5/2024,Update Status,1,paul@zimmermanphoto.com,,,,4976815089
+Reese Wood,000027-001,,Closed,,8/21/2023,8/28/2023,Update Status,6,arw50452@gmail.com,,,,4983524068
+Katie Green,000029-001,little saints - 8 shots,Closed,Keep,8/21/2023,8/21/2023,Update Status,8,katie@littlesaints.com,,,,4983578394
+Amanda Palczynski,000030-001,OMI - 19 Shots,Closed,Return,8/21/2023,8/28/2023,Update Status,19,apalczynski@omi-industries.com,,,,4976821916
+Rebecca Loomis,000031-001,Josh Rosebrook - 7 Photos,Closed,Return,9/11/2023,9/25/2023,Update Status,7,rebecca@joshrosebrook.com,,,,5054679548
+Rebecca Loomis,000031-002,,Closed,Return,9/18/2023,,Update Status,,,,,,5171095103
+Simone Magee,000034-001,,Closed,Return,8/18/2023,8/18/2023,Update Status,1,garmentadhesiveweight@gmail.com,"agency, legacy",,,4983567883
+Alexandra Stack,000035-001,SudScrub - Custom Retouching,Closed,,8/17/2023,,Update Status,,alexandra@sudscrub.com,,,,4976821887
+Meena Butler,000037-001,,Closed,Keep,10/6/2023,10/13/2023,Update Status,,meena@amicole.com,,,,4976821883
+Karen Levine,000038-001,Peach Skin Sheets - 9 Shots,Closed,Keep,10/5/2023,,Update Status,8,sales@peachskinsheets.com,,,,5147432593
+Matt Meyer,000039-001,Crane Baby - 3 Photos,Closed,Keep,8/24/2023,8/24/2023,Update Status,,matthew@crane-usa.com,,,,5023068586
+Christina Tang,000040-001,EHFAR Brands - 12 Hue Shifs,Closed,,8/18/2023,8/25/2023,Update Status,,christinatang@outlook.com,,,,4976821892
+Patricia Huffstutter-Beets,000041-001,Dell Cove Spice - 10 Shots,Closed,Return,8/21/2023,8/28/2023,Update Status,10,patricia@dellcovespices.com,,,,4976821895
+Reese Wood,000043-001,6 Shots - Nitric Oxide,Closed,,8/24/2023,8/31/2023,Update Status,6,,,,,4986047723
+Julia & Wayne,000045-001,,Closed,Keep,10/6/2023,10/13/2023,Update Status,,,,,,4985759276
+Reese Wood,000046-001,Reese Wood - 6 Shots - Prostate Supp,Closed,,8/24/2023,8/31/2023,Update Status,6,arw50452@gmail.com,,,,4987040138
+Keh Aden,000047-001,Keh Aden - Custom Retouching,Closed,,8/17/2023 15:54,,Update Status,,kpadenaike@yahoo.com,,,,5008931091
+Reese Wood,000048-001,Reese Wood - Magnesium Complex - 6 Shots,Closed,,8/24/2023,8/31/2023,Update Status,6,arw50452@gmail.com,,,,4992919966
+Reese Wood,000049-001,Reese Wood - Valerian Root - 10 Shots,Closed,,8/23/2023,8/23/2023,Update Status,10,arw50452@gmail.com,,,,4993623131
+Jana Blankenship,000050-002,Jana Blankenship's Project,Closed,Return,10/6/2023,10/13/2023,Update Status,,captain@captainblankenship.com,,,,5163251265
+Karen Torres,000052-001,Essentra Home - 3 Lifestyle Comps,Closed,Return,9/12/2023,9/26/2023,Update Status,,karen@essentrahome.com,,,,5006677410
+Rikoh Benjhamin,000053-001,Rikoh Benjhamin - 6 Shots,Closed,Keep,9/14/2023,9/28/2023,Update Status,6,info@benjhaminoak.com,,,,5065827422
+Amanda Palczynski,000054-001,,Closed,,,,Update Status,,,,,,5132256886
+Patricia Huffstutter-Beets,000057-001,DellCoveSpice_TableTop_0823,Closed,,9/15/2023,,Update Status,,patricia@dellcovespices.com,,,,5047349691
+Patricia Huffstutter-Beets,000057-002,DellCoveSpice_TableTop_0823,Closed,,9/15/2023,,Update Status,,patricia@dellcovespices.com,,,,5122095503
+Kristy Matus,000058-001,Kristy Matus - 1 Photo,Closed,Return,9/6/2023,9/13/2023,Update Status,1,kmatus@cryodose.com,,,,5007587069
+Kelly Waldren,000059-001,Kelly Waldren - 5 Shots,Closed,Return,9/29/2023,,Update Status,5,kelly@oldwhalingcompany.com,,,,5009576024
+Raquel Pittman,000060-001,Raquel Pittman - 4 Shots,Closed,additional shots,9/19/2023,,Update Status,4,raqi@looray.com,,,,5043924738
+Krysta Morgan,000061-001,Krysta Morgan - 7 Shots,Closed,Keep,9/2/2023,9/9/2023,Update Status,,krysta@poppyandpout.com,,,,5014325167
+Christina Rose,000062-001,Christina Rose - 9 shots,Closed,,9/13/2023,9/1/2023,Update Status,9,sales@kbshimmer.com,,,,5110894605
+John Scannell (copy),000063-001,John Scannell - 24 shots,Closed,Return,9/11/2023,9/25/2023,Update Status,9,john@wearfelicity.com,,,,5054613061
+Naomi Murray,000064-001,Naomi Murray - 6 Shots,Closed,Keep,9/5/2023,9/12/2023,Update Status,6,naomi@mountaingirlessentials.com,,,,5025003397
+Meghan Rowe,000065-001,Meghan Rowe - 24 Shots,Closed,Keep,9/5/2023,9/5/2023,Update Status,24,mrowe@whiteleafprovisions.com,,,,5029638609
+Keh Aden,000066-001,,Refunded,,8/22/2023,8/29/2023,Update Status,,,,,,5031946594
+Jaclyn Benigno,000067-001,Jaclyn Benigno - 5 Shots,Closed,Keep,8/29/2023,9/5/2023,Update Status,5,jaclyn.benigno@weleda.com,,,,5031809379
+Michelle Haner,000069-001,Michelle Harner - 26 Shots,Closed,Return,9/8/2023,9/15/2023,Update Status,26,michelle@saintowen.com,,,,5048711206
+Emily Kennerk,000070-001,Emily Kennerk's Project,Closed,Return,9/7/2023,9/14/2023,Update Status,10,emily@bitchstix.com,,,,5038695791
+Reese Wood,000072-001,Reese Wood - 8 Shots,Closed,,9/12/2023,9/26/2023,Update Status,8,arw50452@gmail.com,,,,5038101352
+Whitney Aronoff,000073-001,Starseed Kitchen,Closed,Return,9/18/2023,,Update Status,,whitney.aronoff@gmail.com,,,,5066664784
+Bianca Williams,000074-001,Mae And George Home Fragrances - 2 Shots,Closed,Return,9/27/2023,,Update Status,2,bianca@maegeorgehomefragrances.com,,,,5169883581
+Nancy Lert,000075-001,Nancy Lert - 3 Photos,Closed,Keep,9/5/2023,9/5/2023,Update Status,3,nancys@opuslineusa.com,,,,5040797631
+Jessica Pritchett,000076-001,Jessica Pritchett - 1 Photo,Closed,Return,9/5/2023,9/12/2023,Update Status,1,jessica@oolibeauty.com,,,,5047591610
+Caroline Fletcher,000077-001,Caroline Fletcher - 12 Shots,Closed,Return,9/20/2023,,Update Status,8,caroline@gladegoggles.com,,,,5063320479
+Caroline Fletcher,000077-002,Caroline Fletcher - 4 Shots,Closed,Return,9/14/2023,9/25/2023,Update Status,4,caroline@gladegoggles.com,,,,5086092526
+Brandy Davis,000078-001,,Closed,,10/6/2023,10/13/2023,Update Status,,givemeglow11@gmail.com,,,,5058011493
+Laura Foote,000079-001,Laura Foote - 29 Shots,Closed,additional shots,9/7/2023,9/14/2023,Update Status,29,laura@thelaurafootedesignsllc.com,,,,5053426877
+Dan Stanley,000081-001,Dan Stanley - 4 Shots,Closed,,9/14/2023,9/28/2023,Update Status,4,dan@purchaseofficials.com,,,,5070761632
+Susan Doherty,000083-001,Susan Doherty - 6 Shots,Closed,Keep,9/14/2023,9/28/2023,Update Status,6,sdoherty@thermoweb.com,,,,5072203514
+Jaclyn Benigno,000084-001,Jaclyn Benigno - 23 Shots,Closed,Keep,9/18/2023,,Update Status,20,jaclyn.benigno@weleda.com,,,,5072444750
+Reese Wood,000085-001,Reese Wood - Methylfolate - 6 Shots,Closed,,9/18/2023,,Update Status,6,arw50452@gmail.com,,,,5086707145
+Jonathon Spagat,000086-001,Jonathon Spagat - 11 shots,Closed,Keep,10/3/2023,,Update Status,,jspagat@nakoma.com,,,,5118575807
+Vivian Zheng,000092-001,,Closed,Keep,10/6/2023,10/13/2023,Update Status,,dplusbllc@gmail.com,,,,5088756831
+Nathan King,000093-001,Nathan King's Project,Closed,Keep,9/19/2023,,Update Status,,nathan@dermaclara.com,,,,5108899791
+Cheryl Sloane,000094-001,UberLube - 3 Shots,Closed,,9/15/2023,9/29/2023,Update Status,3,cheryl@uberlube.com,,,,5096733454
+Lynn Power,000096-001,Lynn Power - 3 Shots,Closed,Return,9/20/2023,,Update Status,3,lynn@lovemasami.com,,,,5146826719
+Adrian Popa,000097-001,Adrian Popa - 360 Spin,Closed,Keep,3/4/2024,3/11/2024,Update Status,,popailie23@gmail.com,,,,5112483758
+Tyler Brouwer,000098-001,Tyler Brouwer - 2 Shots,Closed,Keep,9/20/2023,,Update Status,2,tbrouwer@gmail.com,,,,5110529280
+Patricia Huffstutter-Beets,000102-001,DellCove_OnModel,Closed,,10/6/2023,10/13/2023,Update Status,,patricia@dellcovespices.com,,,,5154545631
+Patricia Huffstutter-Beets,000102-002,DellCove_OnModel,Closed,,10/6/2023,10/13/2023,Update Status,,patricia@dellcovespices.com,,,,5246706277
+Hallie Overman,000103-001,Marie Veronique - 2 Shots,Closed,Return,10/26/2023,11/2/2023,Update Status,2,hallie@marieveronique.com,,,,5125097360
+Keith Gilbert,000104-001,Clear Click Software - 7 Shots,Closed,Return,10/3/2023,,Update Status,7,keith@clearclicksoftware.com,,,,5124079757
+Reese Wood,000106-001,Reese Wood - 6 Shots - Ashwagandha,Closed,,9/18/2023,,Update Status,6,arw50452@gmail.com,,,,5128976367
+Michelle Doan,000109-001,,Closed,,10/6/2023,10/13/2023,Update Status,,,,,,5125942512
+Reese Wood,000111-001,Reese Wood - Berberine - 6 Shots,Closed,,9/20/2023,,Update Status,6,arw50452@gmail.com,,,,5130517864
+Matt Meyer,000112-001,Matt Meyer - Crane Baby - 6 Shots,Closed,Keep,9/18/2023,,Update Status,,matthew@crane-usa.com,,,,5131439743
+Kyle Duazo,000113-001,Kyle Duazo - 12 Shots,Closed,Return,9/20/2023,,Update Status,12,kyle@coletticoffee.com,,,,5142170504
+Fouad Kallamni,000114-001,,Closed,Keep,9/15/2023,9/15/2023,Update Status,,,,,,5146054291
+Krysta Morgan,000115-001,Krysta Morgan - 8 Shots,Closed,Keep,9/27/2023,,Update Status,8,krysta@poppyandpout.com,,,,5144961292
+Laura Foote,000116-001,Laura Foote - 1 Shot,Closed,Return,9/20/2023,,Update Status,1,laura@thelaurafootedesignsllc.com,,,,5144176327
+Keh Aden,000118-001,,Refunded,,,,Update Status,,,,,,5150535189
+BBI Batch 1 Daniela Tesfaie,000119-001,BBI - 892 Shots,Closed,Return,9/27/2023,,Update Status,892,daniela.tesfaie@bbicompany.com,,,,5232934017
+Daniela,000122-001,Daniela Benedetta - 3 Shots,Closed,Keep,9/27/2023,,Update Status,3,daniela@benedetta.com,,,,5159092060
+paul zimmerman,000125-001,shot direction confirmation,Closed,,11/16/2023,11/23/2023,Update Status,,paul@zimmermanphoto.com,,,,5163012160
+AnnaBelle Yorke,000126-001,Parker Baby - 2 Shots,Closed,Return,10/3/2023,,Update Status,2,annabelle@parkerbaby.com,,,,5170001221
+Anne Lee,000128-001,,Closed,,9/18/2023,,Update Status,,hello@dermalessentials.com,,,,5170875781
+Gina Santosuosso,000129-001,G Sleeve - 7 Shots,Closed,Return,10/2/2023,,Update Status,7,gina@g-sleeve.com,,,,5171050198
+Kelli Hobbs,000130-001,Sophia Global - 2 Shots,Closed,Return,9/27/2023,,Update Status,2,kelli.hobbs@sophiaglobal.com,,,,5181294834
+AnnaBelle Yorke,000131-001,Parker Baby - 6 Shots,Closed,,10/12/2023,10/19/2023,Update Status,6,annabelle@parkerbaby.com,,,,5182228926
+Krysta Morgan,000132-001,Poppy & Pout - 9 Shots,Closed,Keep,10/2/2023,,Update Status,9,krysta@poppyandpout.com,,,,5188023440
+Raquel Pittman,000133-001,Looray - Raquel Pittman - 1 Shot,Closed,,10/6/2023,10/13/2023,Update Status,1,raqi@looray.com,,,,5240643530
+Jeffrey Adams,000134-001,SBC Global - 5 shots,Closed,Keep,9/27/2023,,Update Status,5,jadams1433@sbcglobal.net,,,,5195831462
+Jess Campbell,000135-001,Fur You - 5 Shots,Closed,additional shots,10/3/2023,,Update Status,5,jess@furyou.com,,,,5201164060
+Jeffrey Quirin,000136-001,H2O Bottles - 3 Shots,Closed,Return,11/26/2023,12/3/2023,Update Status,3,jeffrey@h2obottles.com,,,,5455061096
+Evelyn Ginossi,000137-001,Marine and Vine - 6 shots,Closed,Tiff,10/11/2023,10/20/2023,Update Status,6,evelyn@marineandvine.com,,,,5214028632
+Ryan Prinzing,000138-001,Ryan Prinzing,Closed,Return,10/3/2023,,Update Status,6,rprinzing@zinggreen.com,,,,5202375689
+Kyle Duazo,000139-001,Coletti - 5 shots,Closed,Return,9/27/2023,,Update Status,5,kyle@coletticoffee.com,,,,5200920602
+Matt Meyer,000140-001,Crane USA - Advanced Retouching,Closed,,10/6/2023,10/13/2023,Update Status,,matthew@crane-usa.com,,,,5201719568
+Carolyn Johnson,000141-001,EarthPak- Johnson - Legacy - 10 Shots,Closed,,10/11/2023,10/18/2023,Update Status,10,carolyn@earthpak.com,,,,5202557185
+Matt McNamara,000146-002,NoColdFeet - Creative Project,Closed,,10/25/2023,11/1/2023,Update Status,,matt@nocoldfeet.co,,,,5295809175
+Keith Gilbert,000147-001,Clear Click Software - 6 Shots,Closed,Return,10/3/2023,,Update Status,6,keith@clearclicksoftware.com,,,,5219649062
+Jonathon Spagat,000148-001,Jonathon Spagat - 1 Shot,Closed,Keep,10/3/2023,,Update Status,,jspagat@nakoma.com,,,,5222338496
+Nancy Lert,000149-001,Opus Line USA - 1 Shot,Closed,additional shots,10/3/2023,,Update Status,1,nancys@opuslineusa.com,,,,5219892707
+Charles Cohen,000150-001,Charles Cohen - 8 Shots,Closed,Keep,3/8/2024,3/15/2024,Update Status,8,charles@justthrivehealth.com,,,,5222393896
+Jeffrey Turback,000151-001,New York First - 2 Shots,Closed,Keep,10/6/2023,10/13/2023,Update Status,2,jeff@newyorkfirst.com,,,,5224555478
+Reese Wood,000154-001,Reese Wood - 6 Shots - RUSH,Closed,Keep,10/3/2023,,Update Status,6,arw50452@gmail.com,rush,,,5227770146
+Brandy Davis,000155-001,Give Me Glow - 28 Shots,Closed,Return,10/19/2023,10/26/2023,Update Status,28,givemeglow11@gmail.com,,,,5229011465
+Matt Meyer - Crane Baby,000156-002,Crane Baby - 16 Shots,Closed,Keep,10/26/2023,11/2/2023,Update Status,16,matthew@crane-usa.com,,,,5352292303
+Charles Cohen,000157-001,Just Thrive Health - 4 Shots,Closed,Keep,10/16/2023,10/23/2023,Update Status,4,charles@justthrivehealth.com,,,,5241191556
+Pamela Kane,000158-001,Nutribiotic - 24 Shots,Closed,Keep,10/26/2023,11/2/2023,Update Status,24,pam@nutribiotic.com,,,,5236302450
+Laurel Shaffer,000159-001,Laurel Skin - 3 Shots,Closed,Keep,10/20/2023,10/27/2023,Update Status,3,laurel@laurelskin.com,,,,5241691968
+Jose Bascaran,000162-001,Jose Bascaran - 4 Shots,Closed,Keep,10/12/2023,10/19/2023,Update Status,4,jose.bascaran@gmail.com,,,,5261512758
+Beth Hurley,000163-001,360 Cookware- 1 GIF,Closed,Return,10/18/2023,10/25/2023,Update Status,1,accounting@360cookware.com,,,,5276327454
+Beth Hurley,000163-002,360 Cookware - 1 Shot 3 day Rush,Closed,Return,10/12/2023,10/19/2023,Update Status,,accounting@360cookware.com,rush,,,5312827378
+Tommy Raymus (copy),000164-001,Hydracup -2 Shots,Closed,Keep,11/20/2023,11/27/2023,Update Status,11,tommy@hydracup.com,,,,5530933228
+Scott Usher,000165-001,Powderhound Products - 5 Shots,Closed,Return,10/17/2023,10/24/2023,Update Status,5,powderhoundproducts@gmail.com,,,,5267468886
+Jay McGinnis,000166-001,Jay McGinnis - Side Sling - 4 Shots,Closed,Keep,10/17/2023,10/24/2023,Update Status,4,jay@side-sling.com,,,,5266875961
+Bohle,000167-001,Bohle - 20 Shots,Closed,Keep,10/27/2023,11/3/2023,Update Status,20,accounting@bohle.com,,,,5300207460
+Reese Wood,000168-001,DoubleWood - 6 Shots,Closed,Keep,11/2/2023,11/9/2023,Update Status,6,arw50452@gmail.com,,,,5267880153
+Brenda Hyre,000169-001,Rejuva Minerals - 2 Shots + 3 Hue Shifts,Closed,Return,10/25/2023,11/1/2023,Update Status,2,rejuvaminerals@rejuvaminerals.com,,,,5275396090
+James Kornacki,000170-001,James Kornacki's Ullo Project,Closed,Keep,10/17/2023,10/24/2023,Update Status,3,james@ullowine.com,,,,5275849010
+Lyric Fergusson (copy),000171-001,Hero Travel Supply- 22 Shots,Closed,additional shots,10/27/2023,11/3/2023,Update Status,21,lyric@herotravelsupply.com,,,,5402325179
+Kyle Duazo,000172-001,Kyle Duazo - Coletti - 8 Shots,Closed,Return,10/18/2023,10/25/2023,Update Status,8,kyle@coletticoffee.com,,,,5277770360
+Susan Njambi,000173-001,Susan Mjambi - 42 Shots,Closed,Return,10/30/2023,11/6/2023,Update Status,35,susanjambi25@gmail.com,,,,5293046841
+Laura Xiao,000174-001,Laura Xiao - Henne Organics - 2 Shots,Closed,Keep,10/18/2023,10/25/2023,Update Status,2,laura@henneorganics.com,,,,5278934701
+Reese Wood,000179-001,Reese Wood - Doublewood - 6 Shots,Closed,Keep,10/18/2023,10/25/2023,Update Status,6,arw50452@gmail.com,,,,5289871748
+Nancy Lert,000184-001,Opus Line USA - 2 Shots,Closed,Keep,10/18/2023,10/25/2023,Update Status,2,nancys@opuslineusa.com,,,,5317614091
+Julia Failey,000185-001,Julia Failey - 9 Shots,Closed,Return,10/27/2023,11/3/2023,Update Status,9,julia@juliafailey.com,,,,5308280079
+Patrick Flynn,000186-001,Frag Out Flavor - 1 Shot,Closed,Keep,11/13/2023,11/20/2023,Update Status,1,patrick@fragoutflavor.com,,,,5434572429
+Angela Swanson,000187-001,LifeHarmonyEnergies - 360s,Closed,Return,10/18/2023,10/25/2023,Update Status,3,angelas@lifeharmonyenergies.com,360,,,5316699584
+MarQuita Jones - 3 Day Rush,000188-001,3 day rush Klarity Kosmetics - 2 Shots,Closed,Return,10/17/2023,10/24/2023,Update Status,2,business@klaritykosmetics.com,rush,,,5320987832
+Keith Gilbert,000189-001,ClearClick - 6 Shots,Closed,Keep,10/18/2023,10/25/2023,Update Status,,keith@clearclicksoftware.com,,,,5321582196
+Reese Wood,000190-001,DoubleWood - 10 Shots,Closed,Keep,11/13/2023,11/20/2023,Update Status,10,arw50452@gmail.com,,,,5444934501
+Jess Meisel,000193-001,RVLSkincare,Closed,additional shots,10/31/2023,11/7/2023,Update Status,7,jess@rvlskincare.com,,,,5326327867
+Jeffrey Turback,000194-001,NYFirst - 6 Shots,Closed,Return,11/9/2023,11/16/2023,Update Status,6,jeff@newyorkfirst.com,,,,5327362325
+Carolyn Johnson,000196-001,EarthPak - 3 Shots,Closed,,10/20/2023,10/27/2023,Update Status,3,carolyn@earthpak.com,,,,5343953141
+Reese Wood,000197-001,Double Wood - 6 Shots,Closed,Keep,10/24/2023,10/31/2023,Update Status,6,arw50452@gmail.com,,,,5343878671
+Karen Levine,000199-001,PeachSkinSheets - 7 Shots,Closed,Keep,10/30/2023,11/6/2023,Update Status,7,sales@peachskinsheets.com,,,,5358831912
+John Scannell,000200-001,3 Day Rush Wear Felicity - 10 Shots,Closed,additional shots,10/20/2023,10/27/2023,Update Status,10,john@wearfelicity.com,rush,,,5352094142
+John Scannell,000200-002,Wear Felicity - 14 Shots,Closed,additional shots,10/27/2023,11/3/2023,Update Status,14,john@wearfelicity.com,,,,5352149887
+John Scannell,000200-003,Wear Felicity - 17 Shots,Closed,additional shots,10/27/2023,11/3/2023,Update Status,1,john@wearfelicity.com,,,,5393728155
+Christina Tang,000201-001,EHFAR Brands - 10 Shots,Closed,Keep,11/1/2023,11/8/2023,Update Status,10,christinatang@outlook.com,,,,5360860867
+Kiersten Smith,000202-001,RUSH - MegaBabe - 2 Shots,Closed,Keep,11/7/2023,11/14/2023,Update Status,2,kiersten@megababebeauty.com,rush,,,5358744703
+Hallie Overman,000203-001,Marie Veronique - Digital Project,Closed,Return,10/24/2023,10/31/2023,Update Status,,hallie@marieveronique.com,,,,5360557607
+Jonas,000204-001,Coastal Crew - 3 Shots,Closed,Return,11/1/2023,11/8/2023,Update Status,3,jonas@coastalcrew.com,,,,5361432082
+Jessica Crotty,000205-001,Crane - 5 Lifestyle Shots,Closed,Return,1/10/2024,1/17/2024,Update Status,5,jcrotty@ccrane.com,,,,5365635986
+Pamela Kane,000206-001,NutriBiotic - 2 Shots,Closed,Keep,11/29/2023,12/6/2023,Update Status,2,pam@nutribiotic.com,,,,5379316708
+Jaclyn Benigno,000207-001,Weleda - 4 Shots,Closed,Keep,11/2/2023,11/9/2023,Update Status,4,jaclyn.benigno@weleda.com,,,,5394310175
+Crissy Lasasso (copy),000208-001,GoodSport - 39 Shots,Closed,Keep,11/26/2023,12/3/2023,Update Status,39,crissy@goodsport.com,,,,5525231186
+Karen Levine,000209-001,PeachSkinSheets - 3 Shots,Closed,Keep,11/1/2023,11/8/2023,Update Status,3,sales@peachskinsheets.com,,,,5377400991
+Reese Wood,000210-001,DoubleWood - 6 Shots,Closed,Keep,11/2/2023,11/9/2023,Update Status,6,arw50452@gmail.com,,,,5376087386
+Reese Wood,000211-001,DoubleWood - 10 Shots,Closed,Keep,11/7/2023,11/14/2023,Update Status,10,arw50452@gmail.com,,,,5376778411
+Laura Foote,000212-001,LauraFooteDesigns - 7 Shots,Closed,additional shots,11/7/2023,11/14/2023,Update Status,7,laura@thelaurafootedesignsllc.com,,,,5383868988
+Christina Rose,000213-001,KBShimmer - 9 Shots,Closed,Return,11/27/2023,12/4/2023,Update Status,9,sales@kbshimmer.com,,,,5384726058
+John Scannell,000214-001,WearFelicity - 7 Shots,Closed,Return,11/1/2023,11/8/2023,Update Status,7,john@wearfelicity.com,,,,5393723575
+Keith Gilbert,000215-001,ClearClick - 7 Shots,Closed,Return,11/1/2023,11/8/2023,Update Status,7,keith@clearclicksoftware.com,,,,5392427112
+Meena Butler,000217-001,AmiCole - 16 Swatches,Closed,Keep,11/21/2023,11/28/2023,Update Status,16,meena@amicole.com,,,,5399948194
+Jonathon Spagat,000218-001,Nakoma - 4 Shots,Closed,Keep,11/8/2023,11/15/2023,Update Status,4,jspagat@nakoma.com,,,,5403308214
+Simone Magee,000219-001,DressDowns - 1 Shot,Closed,Keep,11/16/2023,11/23/2023,Update Status,1,garmentadhesiveweight@gmail.com,,,,5416470227
+Julia Failey,000221-001,Julia Failey - 2 Shots,Closed,Return,12/13/2023,12/20/2023,Update Status,2,julia@juliafailey.com,,,,5409164802
+Caroline Fletcher,000222-001,GladeGoggles - 4 Shots,Closed,Return,11/13/2023,11/20/2023,Update Status,3,caroline@gladegoggles.com,,,,5407422121
+AnnaBelle Yorke,000223-001,Tallslim Tees - 8 Shots - Hue shifts,Closed,Return,11/26/2023,12/3/2023,Update Status,8,annabelle@parkerbaby.com,,,,5409022379
+Angela Swanson,000224-001,LifeHarmonyEnergies - 5 Shots,Closed,,11/14/2023,11/21/2023,Update Status,5,angelas@lifeharmonyenergies.com,,,,5419259102
+Jess Campbell,000226-001,FurYou - reshoot,Closed,,11/21/2023,11/28/2023,Update Status,1,jess@furyou.com,,,,5426342835
+Kelly Waldren,000228-001,OldWhaling - 9 Shots,Closed,Return,11/9/2023,11/16/2023,Update Status,9,kelly@oldwhalingcompany.com,,,,5420319026
+Matt Meyer,000229-001,Crane Baby - 6 Shots,Closed,Keep,11/13/2023,11/20/2023,Update Status,6,matthew@crane-usa.com,,,,5434425182
+Jess Meisel,000230-001,RLVSkincare - 2 Shots,Closed,Return,11/13/2023,11/20/2023,Update Status,3,jess@rvlskincare.com,,,,5435155517
+Kelli Hobbs,000231-001,Sophia Global - 3 Shots,Closed,Return,11/8/2023,11/15/2023,Update Status,3,kelli.hobbs@sophiaglobal.com,,,,5434649420
+Lyric Fergusson,000232-001,HeroTravelSupply - 1 Shot,Closed,Return,11/9/2023,11/16/2023,Update Status,1,lyric@herotravelsupply.com,,,,5436589882
+JASMIN,000233-001,beautylabscosmetics - 4 Shots,Closed,Keep,11/17/2023,11/24/2023,Update Status,4,jasmin@beautylabscosmetics.com,,,,5441810269
+Yasmin Fondeur (copy),000234-001,Yasmin Fondeur - 2 Shots,Closed,Return,11/30/2023,12/7/2023,Update Status,2,yasfondeur@icloud.com,,,,5593081273
+Richard Lee,000235-001,Simvergence - 8 Shots,Closed,additional shots,11/21/2023,11/28/2023,Update Status,8,rlee@simvergence.com,,,,5463659784
+Hallie Overman,000236-001,MarieVeronique - 3 Shots,Closed,Return,11/30/2023,12/7/2023,Update Status,3,hallie@marieveronique.com,,,,5442555700
+Brad Swift,000237-001,Portland Bee Balm - 12 Shots,Closed,Return,11/30/2023,12/7/2023,Update Status,12,brad@portlandbeebalm.com,,,,5444609075
+Katie Green,000238-001,Little Saints - 8 Shots,Closed,Keep,11/9/2023,11/16/2023,Update Status,8,katie@littlesaints.com,,,,5449058719
+Matt Meyer,000247-001,CraneBaby - 13 Shots,Closed,Keep,11/14/2023,11/21/2023,Update Status,13,matthew@crane-usa.com,,,,5449203291
+Hallie Overman,000248-001,MarieVeronique - DIGITAL Order,Closed,Return,11/10/2023,11/17/2023,Update Status,,hallie@marieveronique.com,,,,5449584343
+Patricia Huffstutter-Beets,000249-001,Dell Cove Spice - 2 Shots + 360 Spin,Closed,Return,11/15/2023,11/22/2023,Update Status,2,patricia@dellcovespices.com,,,,5460886015
+John Scannell,000250-001,Wear Felicity - 14 Shots,Closed,Return,11/16/2023,11/23/2023,Update Status,14,john@wearfelicity.com,,,,5469011508
+Brandon Weimer,000251-001,RUSH-BrandiniToffee - 9 Shots,Closed,Keep,11/16/2023,11/23/2023,Update Status,9,brandon@brandinitoffee.com,rush,,,5462064971
+Becky,000252-001,Marushka - 6 Shots,Closed,Return,11/26/2023,12/3/2023,Update Status,6,info@marushka.com,,,,5462293295
+Amber Scinto,000253-001,Sono1420 - 6 Shots,Closed,Keep,12/7/2023,12/14/2023,Update Status,6,amber.scinto@sono1420.com,,,,5468579723
+Ian Wagner,000255-001,CruiserLines - 23 Shots,Closed,Keep,11/17/2023,11/24/2023,Update Status,23,ian@cruiserframes.com,,,,5471423965
+Hyunjoo Albrecht,000256-001,Sinto Gourmet - 13 Shots,Closed,Keep,11/21/2023,11/28/2023,Update Status,,hyunjoo.albrecht@sintogourmet.com,,,,5472095875
+Laura Foote,000257-001,Laura Foote Designs - 1 Shot,Closed,Return,11/16/2023,11/23/2023,Update Status,4,laura@thelaurafootedesignsllc.com,,,,5476835713
+Jess Campbell,000258-001,Fur - 5 Shots,Closed,Keep,11/22/2023,11/29/2023,Update Status,5,jess@furyou.com,,,,5478819309
+Reese Wood,000259-001,DoubleWood - 8 Shots,Closed,Keep,11/29/2023,12/6/2023,Update Status,8,arw50452@gmail.com,,,,5484908470
+Reese Wood,000260-001,DoubleWood - 6 Shots - 3 DAY RUSH,Closed,Keep,11/21/2023,11/28/2023,Update Status,6,arw50452@gmail.com,rush,,,5485217398
+Greta Honold,000261-001,KOBO Candles - 8 Shots,Closed,Return,11/21/2023,11/28/2023,Update Status,8,greta@merzapothecary.com,,,,5493467373
+Jonas,000262-001,Coastal Crew - 1 Shot - Rush,Closed,Return,11/21/2023,11/28/2023,Update Status,1,jonas@coastalcrew.com,rush,,,5523909842
+Gunjan Manghani,000263-001,Arlyn Creative Projects - 24 Shots,Closed,,12/15/2023,12/22/2023,Update Status,,gmanghani@jeanrish.com,,,,5542270005
+Vesta Davidson,000265-001,"Fragrant Isle, 1 Shot",Closed,Return,11/30/2023,12/7/2023,Update Status,1,vesta@fragrantisle.com,,,,5512375495
+Krysta Morgan,000266-001,Poppy&Pout - 30 Shots,Closed,Keep,12/6/2023,12/13/2023,Update Status,30,krysta@poppyandpout.com,,,,5533147686
+Danny,000267-002,BlueWolfCleaner - 50 Shots,Closed,Keep,1/10/2024,1/17/2024,Update Status,8,sean.lester@bluewolfcleaner.com,,,,5724705658
+Arturo Ballines,000268-001,Jarvis - 12 Shots,Closed,Return,11/29/2023,12/6/2023,Update Status,12,aballines@jarvislighting.com,,,,5550458930
+Drayton,000270-001,KOBO Candles - 9 Shots,Closed,Return,11/29/2023,12/6/2023,Update Status,3,greta@merzapothecary.com,,,,5548283474
+Nadya Kozlova,000271-001,Viktor Michael - 4 Shots,Closed,Return,11/30/2023,12/7/2023,Update Status,4,nadya@viktormichael.com,,,,5551057136
+Hallie Overman,000272-001,Marie Veronique - Digital RUSH Project,Closed,,11/28/2023,12/5/2023,Update Status,,hallie@marieveronique.com,rush,,,5544973365
+Andrew Rattie,000273-001,Seller Safeguard - 4 Shots,Closed,Keep,12/6/2023,12/13/2023,Update Status,4,arsafeguard@gmail.com,,,,5552286238
+Jess Rappe,000274-001,Synergy Creative - 8 Shots,Closed,Combined,11/30/2023,12/7/2023,Update Status,8,jrappe@synergycreative.net,rush,,,5551692870
+Hallie Overman,000275-001,MarieVeronique - Digital Order,Closed,,12/5/2023,12/12/2023,Update Status,,hallie@marieveronique.com,,,,5557397692
+Hallie Overman,000277-001,MarieVeronique - Digital Project - RUSH,Closed,Return,11/30/2023,12/7/2023,Update Status,,hallie@marieveronique.com,rush,,,5576413904
+Tommy Raymus,000279-001,HydraCup - 4 Shots,Closed,Keep,11/30/2023,12/7/2023,Update Status,4,tommy@hydracup.com,,,,5577693445
+Ryan Haught,000280-001,QuietBookClub - 2 Shots,Closed,Keep,12/6/2023,12/13/2023,Update Status,2,haught123@aol.com,,,,5585670124
+Reese Wood,000281-001,Double Wood - 6 Shots,Closed,Keep,12/8/2023,12/15/2023,Update Status,6,arw50452@gmail.com,,,,5585360111
+Amanda Palczynski,000282-001,OMI Industries - 360 Spin,Closed,Keep,12/11/2023,12/18/2023,Update Status,1,apalczynski@omi-industries.com,,,,5601373942
+Jen Peñaflor,000283-001,RUSH- FullCircleHome - 4 Shots,Closed,Return,12/5/2023,12/12/2023,Update Status,4,jen@fullcirclehome.com,rush,,,5604136833
+Daniela Tesfaie,000284-001,BBI - 6 Shots,Closed,Return,12/13/2023,12/20/2023,Update Status,6,daniela.tesfaie@bbicompany.com,,,,5609172511
+Emma Masotti,000285-001,MicroFiber Wholesale - 4 Shots,Closed,Keep,12/18/2023,12/25/2023,Update Status,4,emma@microfiberwholesale.com,,,,5605448492
+Daniela Tesfaie,000290-001,BBI - 6 Shot - 24 Hr Rush,Closed,Return,12/6/2023,12/13/2023,Update Status,6,daniela.tesfaie@bbicompany.com,rush,,,5611977585
+Reese Wood,000295-001,Double Wood - 8 Shots,Closed,Keep,12/14/2023,12/21/2023,Update Status,8,arw50452@gmail.com,,,,5629220512
+Tommy Raymus,000296-001,HydraCup - 5 Shots,Closed,Keep,12/11/2023,12/18/2023,Update Status,6,tommy@hydracup.com,,,,5622887103
+Keith Gilbert,000297-001,Clear Click Software - 11 Shots,Closed,Return,12/11/2023,12/18/2023,Update Status,11,keith@clearclicksoftware.com,,,,5631727332
+Kelli Klamet,000298-001,RUSH - Sophia Global - 17 Shots,Closed,Return,12/11/2023,12/18/2023,Update Status,17,kelli.klamet@sophiaglobal.com,rush,,,5630924335
+Angela Swanson,000299-001,LifeHarmonyEnergies - 5 360s,Closed,Return,2/1/2024,2/8/2024,Update Status,5,angelas@lifeharmonyenergies.com,,,,5923322077
+Richelle Goodloe,000300-001,Bentgo - 16 Shots,Closed,Keep,12/11/2023,12/18/2023,Update Status,16,richelle@pureenrichment.com,,,,5640347913
+Caroline Fletcher (copy),000301-001,Glade Goggles - 20 Shots,Closed,Return,12/20/2023,12/27/2023,Update Status,20,caroline@gladegoggles.com,,,,5696820830
+Ryan Armour,000302-001,Sub70 Golf,Closed,Return,12/19/2023,12/26/2023,Update Status,4,ryan@hurricanegolf.com,,,,5640727021
+Noah,000303-001,TheForeverRose - 9 Shots,Closed,Return,12/21/2023,12/28/2023,Update Status,9,email@theforeverrose.com,,,,5647937741
+Brandon Lewis,000304-001,Aspen Greens - 12 Shots,Closed,Keep,12/18/2023,12/25/2023,Update Status,12,blewis@aspengreen.com,,,,5655006334
+JACKY BEASSE,000305-001,BrigitteBeaute - 2 Shots,Closed,Keep,1/10/2024,1/17/2024,Update Status,2,info@brigittebeautebeverlyhills.com,,,,5667391780
+Reese Wood,000306-001,Double Wood - 6 Shots,Closed,Keep,12/14/2023,12/21/2023,Update Status,6,arw50452@gmail.com,,,,5663164632
+Ryan Prinzing,000307-001,ZingGreen - 3 Shots,Closed,Keep,12/21/2023,12/28/2023,Update Status,3,rprinzing@zinggreen.com,,,,5681877485
+Amanda Palczynski (copy),000308-001,OMI-Industries - 2 Shots,Closed,Return,12/19/2023,12/26/2023,Update Status,2,apalczynski@omi-industries.com,rush,,,5707655843
+Kessara Dhana,000309-001,LINNEA - 4 Shots,Closed,Return,12/19/2023,12/26/2023,Update Status,4,kessara.dhana@linneaandco.com,,,,5686614401
+Rachel Lankford,000310-001,PremiumPaperTube - 20 Shots,Closed,Return,12/28/2023,1/4/2024,Update Status,20,rachel@premierpapertube.com,,,,5690419594
+Cole Tininenko,000311-001,AlliedCycleWorks - 5 Shots,Closed,Return,1/5/2024,1/12/2024,Update Status,6,cole@alliedcycleworks.com,,,,5748099466
+Johnny Dubbaneh,000312-001,Za'Atar - Creative Project,Closed,,,,Update Status,,johnny@zandzdc.com,,,,5706047806
+Reese Wood,000313-001,Double Wood - 16 Shots,Closed,Keep,1/11/2024,1/18/2024,Update Status,16,arw50452@gmail.com,,,,5706354312
+Karen Torres,000314-001,EssentraHome - 6 Shots,Closed,additional shots,12/29/2023,1/5/2024,Update Status,6,karen@essentrahome.com,,,,5716948035
+Bianca Williams,000315-001,Mae & George - 2 Shots,Closed,Return,1/5/2024,1/12/2024,Update Status,2,bianca@maegeorgehomefragrances.com,,,,5715505601
+Jaclyn Benigno,000316-001,Weleda - 37 Shots,Closed,Keep,1/8/2024,1/15/2024,Update Status,37,jaclyn.benigno@weleda.com,,,,5713600529
+Michelle Haner,000317-001,SaintOwen - 8 Shots,Closed,Return,1/8/2024,1/15/2024,Update Status,8,michelle@saintowen.com,,,,5730534376
+Gunjan Manghani,000318-001,JeanRish - 1 Shot,Closed,,1/12/2024,1/19/2024,Update Status,1,gmanghani@jeanrish.com,,,,5833847216
+Annia Spahr,000319-001,Albea - 1 Shot,Closed,Return,1/8/2024,1/15/2024,Update Status,1,annia.spahr@albea-group.com,,,,5730844632
+Reese Wood,000320-001,DoubleWood - 6 Shots,Closed,Keep,2/7/2024,2/14/2024,Update Status,6,arw50452@gmail.com,,,,5747934621
+Reese Wood,000321-001,DoubleWood - 6 Shots (Psyllium Husk),Closed,Keep,1/30/2024,2/6/2024,Update Status,6,arw50452@gmail.com,,,,5747946126
+Kelli Klamet,000322-001,SophiaGlobal - 5 Shots RUSH,Closed,Return,1/3/2024,1/10/2024,Update Status,5,kelli.klamet@sophiaglobal.com,rush,,,5747685064
+Reese Wood,000325-001,Double Wood - 10 Shots (B Complex),Closed,Keep,2/8/2024,2/15/2024,Update Status,10,arw50452@gmail.com,,,,5754750628
+Matthew Taulbee,000326-001,VT Advantec - 20 Shots,Closed,Return,1/23/2024,1/30/2024,Update Status,20,taulbee.matthew@gmail.com,,,,5774860600
+Tommy Raymus (copy),000327-001,HydraCup - 2 Shots,Closed,Keep,1/16/2024,1/23/2024,Update Status,2,tommy@hydracup.com,,,,5831947535
+Kristy Matus,000328-001,Nuance Medical - 2 Shots,Closed,Keep,2/1/2024,2/8/2024,Update Status,2,kmatus@nuancemedical.com,,,,5755203302
+Ryan,000332-001,BierStix - 4 Shots,Closed,Return,1/9/2024,1/16/2024,Update Status,4,rbierstick@gmail.com,,,,5758626416
+Karen Levine,000333-001,PeachSkinSheets - 13 Shots,Closed,Return,1/23/2024,1/30/2024,Update Status,13,sales@peachskinsheets.com,,,,5781317417
+Amanda Palczynski,000334-001,OMI - Advanced Files,Closed,Return,1/5/2024,1/12/2024,Update Status,,apalczynski@omi-industries.com,,,,5782539774
+Jennifer Mccarthy,000335-001,Victory Foods - 1 Rush Shot,Closed,Keep,1/17/2024,1/24/2024,Update Status,1,wholesale@victorydancefoods.com,rush,,,5784195088
+Jeffrey Turback,000336-001,NYFirst - 4 Shots,Closed,Return,1/10/2024,1/17/2024,Update Status,4,jeff@newyorkfirst.com,,,,5790804364
+Tim Jean Paul,000341-001,JeanPaul - 14 Shots,Closed,Return,1/17/2024,1/24/2024,Update Status,12,tim@jeanpaulusa.com,,,,5810691677
+Curt Nichols,000342-001,Glade Goggles - 12 Shots,Closed,Return,1/18/2024,1/25/2024,Update Status,12,curt@gladegoggles.com,,,,5795467010
+Drayton,000343-001,KOBO - 30 Shots,Closed,Return,1/16/2024,1/23/2024,Update Status,30,drayton@kobocandles.com,,,,5798189120
+Amanda Palczynski,000344-001,OMI - 2 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,2,apalczynski@omi-industries.com,,,,5799382899
+Nathan King,000345-001,DermaClara - 2 Shots,Closed,Keep,1/24/2024,1/31/2024,Update Status,2,nathan@dermaclara.com,,,,5800792614
+shelby meyer,000346-001,GutPersonal - 1 Shot,Closed,additional shots,1/18/2024,1/25/2024,Update Status,1,shelby@gutpersonal.com,,,,5814466422
+Raul Torres,000349-002,Siltora Corp - 18 Shots,Closed,Return,2/21/2024,2/28/2024,Update Status,10,raultorres.rt@hotmail.com,,,,5893773365
+Fouad Kallamni,000350-001,Mina - 4 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,8,fouad@casablancafoods.com,multiple,,,5822211303
+Marcy Somenek,000351-001,DicksonData - 16 Shots,Closed,additional shots,1/26/2024,2/2/2024,Update Status,16,msomenek@dicksondata.com,,,,5822967965
+Nancy Lert,000352-001,OpusLineUSA - 2 Shots,Closed,Keep,1/24/2024,1/31/2024,Update Status,2,nancys@opuslineusa.com,,,,5824537031
+Joy Williams,000356-001,NinniCo - 12 Shots,Closed,Return,1/23/2024,1/30/2024,Update Status,12,joy@ninnico.com,,,,5824984086
+Tommy Raymus (copy),000359-001,HydraCup - 6 Shots,Closed,Keep,1/23/2024,1/30/2024,Update Status,6,tommy@hydracup.com,,,,5869160772
+Jonathon Spagat,000360-001,RitDye - 2 Shots,Closed,Keep,2/16/2024,2/23/2024,Update Status,2,jspagat@nakoma.com,,,,6040507469
+Brandon Weimer,000362-001,Brandini Toffee - 4 Shots,Closed,additional shots,2/2/2024,2/9/2024,Update Status,4,brandon@brandinitoffee.com,,,,5907246461
+Richard Lee,000363-001,Simvergence - 1 Shot,Closed,Keep,1/23/2024,1/30/2024,Update Status,1,rlee@simvergencecom.onmicrosoft.com,,,,5842421763
+Diego Armendaiz,000364-001,Mama Grande Tortilla Factory - 1 Shot,Closed,Keep,2/16/2024,2/23/2024,Update Status,1,mg10tortillas@gmail.com,,,,5852513262
+Karen Levine,000365-001,PeachSkinSheets - 1 Shot,Closed,Return,1/23/2024,1/30/2024,Update Status,1,sales@peachskinsheets.com,,,,5847238147
+Curt Nichols,000366-001,GladeGoggles - 24 Shots,Closed,Return,1/26/2024,2/2/2024,Update Status,20,curt@gladegoggles.com,,,,5843155093
+Yori Takeda,000367-001,AtlasWorldwide - 2 Shots,Closed,Keep,2/1/2024,2/8/2024,Update Status,2,takeda@atlasworldusa.com,,,,5860107295
+Ryan Prinzing,000368-001,ZingGreen - 4 Shots,Closed,Keep,1/25/2024,2/1/2024,Update Status,4,rprinzing@zinggreen.com,,,,5849652037
+Christina Tang,000369-001,EHFAR Brand - 1 Shot,Closed,additional shots,3/5/2024,3/12/2024,Update Status,1,christinatang@outlook.com,,,,5853326988
+Reese Wood,000370-001,DoubleWood - 6 Shots,Closed,Keep,1/30/2024,2/6/2024,Update Status,6,arw50452@gmail.com,,,,5858554573
+Reese Wood,000371-001,Double Wood -  8 Shots - reshoot,Closed,Keep,2/7/2024,2/14/2024,Update Status,8,arw50452@gmail.com,,,,5858558446
+Marek Wolanowski,000375-001,StamperCheese - 1 Shot - 24 HR Rush,Closed,pick up,1/18/2024,1/25/2024,Update Status,1,wolanowski@yahoo.com,rush,,,5870046775
+Karen Torres,000377-001,EssentraHome - 3 Shots,Closed,Return,2/1/2024,2/8/2024,Update Status,3,karen@essentrahome.com,,,,5915226927
+Laura Foote,000378-001,LauraFooteDesign - 35 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,35,laura@thelaurafootedesignsllc.com,,,,5879339410
+Gunjan Manghani,000379-001,JeanRish - 6 Shots,Closed,Return,1/26/2024,2/2/2024,Update Status,6,gmanghani@jeanrish.com,,,,5893600269
+AnnaBelle Yorke,000380-001,ParkerBaby - 2 Shots,Closed,Return,1/30/2024,2/6/2024,Update Status,2,annabelle@parkerbaby.com,,,,5879710009
+JOSHUA JONES,000383-001,RANAVAT - 1 Shot,Closed,Return,2/1/2024,2/8/2024,Update Status,1,josh@ranavat.com,,,,5893502450
+Marek Wolanowski,000385-001,StamperCheese - Digital Project,Closed,,1/25/2024,2/1/2024,Update Status,,wolanowski@yahoo.com,,,,5885373062
+shelby meyer,000386-001,GutPersonal - 3 Shots,Closed,Keep,1/30/2024,2/6/2024,Update Status,3,shelby@gutpersonal.com,multiple,,,5891443301
+Amber Scinto,000387-001,Sono1420 - 5 Shots - Rushed,Closed,Keep,1/29/2024,2/5/2024,Update Status,5,amber.scinto@sono1420.com,rush,,,5907393172
+Karen Levine,000388-001,PeachSkinSheets - 12 Shots,Closed,Return,2/1/2024,2/8/2024,Update Status,12,sales@peachskinsheets.com,,,,5918620263
+Elizabeth Williams,000390-001,CoatCheckChicago - 1 Photo,Closed,Return,2/27/2024,3/5/2024,Update Status,1,liz@coatcheckchicago.com,,,,5933054720
+Debra Dougherty,000392-001,ProCore Products - 16 Shots,Closed,Keep,3/7/2024,3/14/2024,Update Status,16,debra@procoreproducts.com,,,,5952255656
+Daniela Devitt,000393-001,YumLunchBox - 13 shots,Closed,Return,2/22/2024,2/29/2024,Update Status,13,ddevitt@yumboxlunch.com,,,,6014480938
+Marcy Somenek,000394-001,DicksonData - 1 Shot,Closed,Return,2/2/2024,2/9/2024,Update Status,1,msomenek@dicksondata.com,,,,5953294087
+Elizabeth Williams,000395-001,CoatCheckChicago - DIGITAL PROJECT,Closed,,2/15/2024,2/22/2024,Update Status,0,liz@coatcheckchicago.com,,,,5953100711
+Brenda Hyre,000396-001,Rejuva Minerals - 1 Shot,Closed,Keep,2/15/2024,2/22/2024,Update Status,1,rejuvaminerals@rejuvaminerals.com,,,,5960162185
+Tim Tierney,000397-001,STOCK - 9 Shots,Closed,Return,2/7/2024,2/14/2024,Update Status,9,tim@stockmfgco.com,,,,5953783985
+Jeffrey Adams,000398-001,Montrose Colors - 5 Shots,Closed,Keep,2/6/2024,2/13/2024,Update Status,5,jadams1433@sbcglobal.net,,,,5954496013
+Brittany Beck,000400-001,Terra & Talia - Creative Photography,Closed,pick up,3/21/2024,3/28/2024,Update Status,25,terratalia.jewelry@gmail.com,,,,6036172114
+N/A,000401-001,TakaraBio - 16 Shots,Closed,Return,2/29/2024,3/7/2024,Update Status,16,jennifer_kolanek@takarabio.com,,,,6091149142
+Tommy Raymus,000403-001,Hydracup - 1 shot 3 day Rush,Closed,Keep,2/1/2024,2/8/2024,Update Status,1,tommy@hydracup.com,rush,,,5963757289
+Curt Nichols,000404-001,GladeGoggles - 12 Shots,Closed,Return,2/14/2024,2/21/2024,Update Status,12,curt@gladegoggles.com,,,,5971352602
+Reese Wood,000405-001,DoubleWood - 10 Shots,Closed,Keep,2/13/2024,2/20/2024,Update Status,10,arw50452@gmail.com,,,,5972995082
+Kelly Waldren,000406-001,OldWhaling - 3 Shots,Closed,Return,2/16/2024,2/23/2024,Update Status,3,kelly@oldwhalingcompany.com,,,,5973511780
+Annabelle Yorke,000407-001,TallSlimTees - 3 Shots,Closed,Return,2/13/2024,2/20/2024,Update Status,3,annabelle@tallslimtees.com,,,,5983141089
+Matthew Taulbee,000408-001,VT Advantec - DIGITAL,Closed,,2/7/2024,2/14/2024,Update Status,,taulbee.matthew@gmail.com,,,,5990867232
+Rita Brown,000417-001,PharmaVisita - 7,Closed,Keep,2/20/2024,2/27/2024,Update Status,7,bd@pharmvista.com,,,,6021603785
+Charles Cohen,000418-001,JustThrive - 4 shots,Closed,Keep,3/6/2024,3/13/2024,Update Status,4,charles@justthrivehealth.com,,,,5988620666
+Adam Arvanitakis,000420-001,Winix -103,Closed,Return,2/15/2024,2/22/2024,Update Status,103,aarvanitakis@winixinc.com,,,,5990881062
+Brandon Weimer,000421-001,Brandini Toffee - 2 Shots,Closed,Keep,2/6/2024,2/13/2024,Update Status,2,brandon@brandinitoffee.com,,,,5990973612
+Jenny Patinkin,000426-001,Jenny Patinkin - 3 Shots,Closed,Return,2/23/2024,3/1/2024,Update Status,3,jenny@jennypatinkin.com,,,,6012856693
+Reese Wood,000427-001,Urolithin A - 6 photos,Closed,Keep,2/16/2024,2/23/2024,Update Status,6,arw50452@gmail.com,,,,6022273264
+Julie Kreblin,000428-001,Julie Kreblin's Project - 1,Closed,Keep,2/27/2024,3/5/2024,Update Status,1,jkreblin@gmail.com,,,,6023031320
+Jess Campbell,000430-001,Fur LLC - 5 shots,Closed,Keep,3/27/2024,4/3/2024,Update Status,5,jess@furyou.com,,,,6296063969
+Nicole Vanquaethem,000431-001,GutPersonal - 32 Shots,Closed,additional shots,2/16/2024,2/23/2024,Update Status,32,shelby@gutpersonal.com,,,,6029886626
+Nicole Vanquaethem,000431-002,GutPersonal - 1 Shot,Closed,additional shots,2/16/2024,2/23/2024,Update Status,,shelby@gutpersonal.com,,,,6074655744
+Tommy Raymus (copy),000433-001,HydraCup - 2 Shots,Closed,Keep,2/16/2024,2/23/2024,Update Status,2,tommy@hydracup.com,rush,,,6082029774
+Christina Rose,000434-001,KBShimmer - 9 Shots,Closed,Return,2/16/2024,2/23/2024,Update Status,9,sales@kbshimmer.com,,,,6028664869
+Emily Baltz,000435-001,Odacite - 9,Closed,Return,2/27/2024,3/5/2024,Update Status,9,emily.baltz@odacite.com,,,,6031493603
+Charles Cohen,000436-001,JustThrive - 4 Shots,Closed,Keep,3/6/2024,3/13/2024,Update Status,4,charles@justthrivehealth.com,,,,6049886867
+Beth Lawrence,000437-001,Freshie&Zero - 13 Shots,Closed,Return,2/27/2024,3/5/2024,Update Status,13,beth@freshieandzero.com,,,,6046738011
+Derek Gifford,000438-001,ArmanaProductions - 1 Test Shot,Closed,additional shots,4/9/2024,4/16/2024,Update Status,1,support@armanaproductions.com,,,,6039278530
+Adrian Bouthot,000439-001,"RinckAdvertising - 6, 360s",Closed,,3/28/2024,4/4/2024,Update Status,6,adrian@rinckadvertising.com,,,,6282906775
+Keith Gilbert,000440-001,ClearClick - 8 Shots,Closed,Return,2/16/2024,2/23/2024,Update Status,8,keith@clearclicksoftware.com,,,,6056333271
+Carly Mulvenna,000441-001,Carly Julia Sells Stuff - Creative Project,Closed,,3/5/2024,3/12/2024,Update Status,,carly@carlyjuliasellsstuff.com,,,,6097569561
+Shauna Miller,000442-001,FoxTrading - 3 Shots,Closed,Keep,3/1/2024,3/8/2024,Update Status,3,ftcteam@foxtradingco.com,,,,6109763762
+Charles Cohen,000443-001,JustThrive - 4 Shots,Closed,Keep,3/21/2024,3/28/2024,Update Status,4,charles@justthrivehealth.com,,,,6066284948
+Kyle Duazo,000444-001,ColettiCoffee - 14 Shots,Closed,Keep,3/20/2024,3/27/2024,Update Status,14,kyle@coletticoffee.com,,,,6069450761
+Kessara Dhana,000445-001,LINNEA - 5 Shots - RUSH,Closed,Return,2/21/2024,2/28/2024,Update Status,5,kessara.dhana@linneaandco.com,rush,,,6074432821
+Kelli Klamet,000446-001,SophiaGlobal - 11 Shots - RUSH,Closed,Return,2/22/2024,2/29/2024,Update Status,11,kelli.klamet@sophiaglobal.com,rush,,,6074482757
+Ryan Prinzing,000447-001,Drankful LLC Products - Videography,Closed,Keep,3/18/2024,3/25/2024,Update Status,1,rprinzing@zinggreen.com,,,,6191168569
+Kyle Chong,000448-001,AspenGreen - 7 Shots,Closed,Keep,3/8/2024,3/15/2024,Update Status,7,kchong@aspengreen.com,,,,6118584735
+Kyle Chong,000448-002,AspenGreen - 16 Shots,Closed,Keep,3/1/2024,3/8/2024,Update Status,16,kchong@aspengreen.com,rush,,,6149239223
+Casey Johnson,000453-001,OSOSupply - Add on Legacy 20851,Closed,Return,2/29/2024,3/7/2024,Update Status,18,cjohnson@ososupplyco.com,,,,6082756236
+Kaitlyn Mahnke,000454-001,Bentgo - 40 Shots,Closed,Return,2/29/2024,3/7/2024,Update Status,40,richelle@pureenrichment.com,,,,6092117219
+Tommy Raymus,000456-001,Hydracup - 2 shots,Closed,Keep,2/22/2024,2/29/2024,Update Status,2,tommy@hydracup.com,,,,6099156358
+Kaitlyn Mahnke,000457-001,Bentgo - 20 shots,Closed,Return,3/6/2024,3/13/2024,Update Status,20,kaitlyn.mahnke@pureenrichment.com,,,,6101355342
+Tim Foster,000458-001,PennyRoyal - 5 Shots,Closed,additional shots,3/8/2024,3/15/2024,Update Status,5,tim@pennyroyalstudio.com,,,,6102435403
+Amber Scinto,000459-001,Sono1420 - 4 Shots - RUSH,Closed,Keep,2/29/2024,3/7/2024,Update Status,3,amber.scinto@sono1420.com,rush,,,6110207644
+Jess Rappe,000460-001,Synergy Creative - 6 Shots,Closed,additional shots,3/1/2024,3/8/2024,Update Status,6,jrappe@synergycreative.net,,,,6120240724
+Krysta Morgan,000462-001,Poppy & Pout - 22 Shots,Closed,Keep,3/1/2024,3/8/2024,Update Status,22,krysta@poppyandpout.com,,,,6120744415
+Krysta Morgan,000462-002,Krysta Morgan - 9 Shots,Closed,Keep,3/8/2024,3/15/2024,Update Status,,krysta@poppyandpout.com,,,,6188544684
+Kelli Klamet,000463-001,Sophia Global - 2 Shots - RUSH,Closed,Return,2/29/2024,3/7/2024,Update Status,2,kelli.klamet@sophiaglobal.com,,,,6120712321
+Emily Baltz,000464-001,Odacite - 4 Shots,Closed,,3/1/2024,3/8/2024,Update Status,4,emily.baltz@odacite.com,,,,6121333107
+Darryn Wu,000467-001,MadBunnyCoffee - 4 Shots,Closed,Keep,3/15/2024,3/22/2024,Update Status,4,madbunnycoffee@gmail.com,,,,6179480175
+Karla Dann,000469-001,OMI - 360s,Closed,Return,3/18/2024,3/25/2024,Update Status,48,kdann@omi-industries.com,,,,6128160781
+Carly Mulvenna,000470-001,Carly Sells Stuff - 4 Creative Shots,Closed,,,,Update Status,0,carly@carlyjuliasellsstuff.com,,,,6172616144
+Casey Johnson,000471-001,OSO Supply - 6 Shots,Closed,Return,3/8/2024,3/15/2024,Update Status,6,cjohnson@ososupplyco.com,,,,6139295688
+Kelli Klamet,000472-001,Sophia Global - 3 Shots - RUSH,Closed,Return,3/1/2024,3/8/2024,Update Status,3,kelli.klamet@sophiaglobal.com,,,,6141066237
+Emily Kennerk,000473-001,BitchStix - 10 Shots,Closed,Keep,3/11/2024,3/18/2024,Update Status,10,emily@bitchstix.com,,,,6156390367
+Christina Tang,000474-001,EHFAR - 10 Shots,Closed,additional shots,3/25/2024,4/1/2024,Update Status,10,christinatang@outlook.com,,,,6149242834
+Megan Gustafson,000475-001,Glade - 360s,Closed,additional shots,3/13/2024,3/20/2024,Update Status,8,megan@gladeoptics.com,,,,6166498356
+Emma Masotti,000476-001,MicroFiber Wholesale - 11 Shots,Closed,additional shots,3/20/2024,3/27/2024,Update Status,11,emma@microfiberwholesale.com,,,,6149916782
+Regina Muhammad,000477-001,GluCandle - 1 Shot,Closed,Return,3/11/2024,3/18/2024,Update Status,1,hello@glucandle.co,,,,6156618629
+Brian Bulgatz,000480-001,HPC Optics - 8 Shots,Closed,Return,3/12/2024,3/19/2024,Update Status,8,brian.bulgatz@gmail.com,,,,6161219938
+John Murphy,000481-001,TreeLine Cheese - 22 Shots,Closed,Keep,4/8/2024,4/15/2024,Update Status,22,manager@treelinecheese.com,,,,6166545369
+Jenny Patinkin,000483-001,JennyPatinkin - 13 Shots,Closed,pick up,3/27/2024,4/3/2024,Update Status,13,jenny@jennypatinkin.com,,,,6204516529
+N/A,000489-001,Electrolux - February 2024 Invoice,Closed,,,,Update Status,,hannah.humphreys@electrolux.com,,,,6541873048
+Jonathan Gogel,000491-001,Intelligentsia - 12 Shots,Closed,Return,3/21/2024,3/28/2024,Update Status,12,jgogel@intelligentsiacoffee.com,,,,6188313620
+E.G. Fishburne,000492-001,ZingZang - 27 Shots,Closed,Keep,4/3/2024,4/10/2024,Update Status,27,egfishburne@zingzang.com,,,,6188093692
+Tim Foster,000493-001,PennyRoyalStudio - 1 Shot,Closed,Return,3/13/2024,3/20/2024,Update Status,1,tim@pennyroyalstudio.com,,,,6188922282
+JOSHUA JONES,000494-001,RANAVAT - 2 Shots,Closed,Return,3/26/2024,4/2/2024,Update Status,2,josh@ranavat.com,,,,6288721632
+Larry Wu,000495-001,WUJU LLC -6 Shots,Closed,Return,4/3/2024,4/10/2024,Update Status,6,larry@wujufoods.com,,,,6198449218
+Jess Rappe,000496-001,SynergyCreative - 4 Shots,Closed,Return,3/15/2024,3/22/2024,Update Status,4,jrappe@synergycreative.net,,,,6200061752
+Tamara Anderson,000497-001,TamaraSugar - 6 Shots,Closed,Return,3/26/2024,4/2/2024,Update Status,6,tamara@tamarassugar.com,,,,6209869312
+Nicole Vanquaethem,000498-001,GutPersonal - 1 Shot,Closed,additional shots,3/15/2024,3/22/2024,Update Status,1,nicole@gutpersonal.com,,,,6221955448
+N/A,000499-001,"BBI - $1,515",Closed,,,,Update Status,,daniela.tesfaie@bbicompany.com,,,,6541889899
+Nancy Lert,000500-001,OpusLineUSA - 2 shots,Closed,Keep,3/22/2024,3/29/2024,Update Status,2,nancys@opuslineusa.com,,,,6237352729
+Nicole Vanquaethem,000505-001,GutPersonal - 1 Shot,Closed,additional shots,3/15/2024,3/22/2024,Update Status,,nicole@gutpersonal.com,,,,6254653583
+Emma Masotti,000506-001,MicroFiber - 2 Shots,Closed,additional shots,3/25/2024,4/1/2024,Update Status,2,emma@microfiberwholesale.com,,,,6259300163
+Drew Weingart,000508-001,Glade Goggles - 16 Shots,Closed,Tiff,,,Update Status,,drew@gladeoptics.com,,,,6447779133
+Lee Guerringue,000509-001,Surrup - 12 Shots,Closed,Return,3/25/2024,4/1/2024,Update Status,12,lguerringue@gmail.com,,,,6264349891
+Rikoh Benjhamin,000510-001,Benjhamin Oak - 1 Shot,Closed,Keep,3/28/2024,4/4/2024,Update Status,1,info@benjhaminoak.com,,,,6288503265
+Matt Meyer,000512-001,CraneUSA - 1 Shot,Closed,Keep,3/28/2024,4/4/2024,Update Status,1,matthew@crane-usa.com,,,,6268281131
+Emily Cunningham,000513-001,MoringaConnect - 1 Shot,Closed,Keep,3/29/2024,4/5/2024,Update Status,1,emily@moringaconnect.com,,,,6263638115
+Emma Masotti,000515-001,MicroFiber - 8 Shots,Closed,Keep,4/2/2024,4/9/2024,Update Status,8,emma@microfiberwholesale.com,,,,6269413475
+Hailey Porter,000516-001,Sienna Naturals - 2 Shots,Closed,Keep,3/28/2024,4/4/2024,Update Status,2,hailey@siennanaturals.com,,,,6270251318
+Krysta Morgan,000517-001,Poppy&Pout - 5 Shots,Closed,Keep,4/12/2024,4/19/2024,Update Status,5,krysta@poppyandpout.com,,,,6279196104
+Tim Hall,000519-001,Lifted Naturals - 1 Shot,Closed,Keep,3/29/2024,4/5/2024,Update Status,1,tim@liftednaturals.com,,,,6280419108
+Jeni Mundy,000520-001,RescueFlats - 4 Shots,Closed,Keep,4/2/2024,4/9/2024,Update Status,4,jeni@rescueflats.com,,,,6282604348
+Jenny Patinkin,000521-001,Jenny Patinkin - 1 Shot,Closed,pick up,3/29/2024,4/5/2024,Update Status,1,jenny@jennypatinkin.com,,,,6298972620
+Tommy Raymus,000522-001,HydraCup - 1 shot - RUSH,Closed,additional shots,4/3/2024,4/10/2024,Update Status,1,tommy@hydracup.com,rush,,,6334701244
+Pam Rodgers,000525-001,StellaChroma - 5 Shots,Closed,Return,4/2/2024,4/9/2024,Update Status,5,pam@stellachroma.com,,,,6296339264
+Christina Rose,000526-001,KBShimmer - 7 Shots,Closed,Return,4/8/2024,4/15/2024,Update Status,7,sales@kbshimmer.com,rush,,,6304879152
+E.G. Fishburne,000527-001,ZingZang - 9 Shots,Closed,Keep,4/3/2024,4/10/2024,Update Status,9,egfishburne@zingzang.com,,,,6305049345
+AnnaBelle Yorke,000528-001,ParkerBaby - 8 Shots,Closed,Return,4/10/2024,4/17/2024,Update Status,8,annabelle@parkerbaby.com,,,,6308577916
+Jana Blankenship,000529-001,CaptainBlakenship - 2 shots,Closed,Keep,4/2/2024,4/9/2024,Update Status,2,captain@captainblankenship.com,,,,6313633319
+Annia Spahr,000530-001,Albea - 2 Shots,Closed,Return,4/10/2024,4/17/2024,Update Status,2,annia.spahr@albea-group.com,,,,6313673421
+Nicole Vanquaethem,000531-001,GutPersonal - 1 shot,Closed,additional shots,3/29/2024,4/5/2024,Update Status,1,nicole@gutpersonal.com,,,,6321618315
+Ryan Armour,000532-001,GolfSub70 - 6 Shots,Closed,Return,4/5/2024,4/12/2024,Update Status,6,ryan@golfsub70.com,,,,6314729167
+Pam Rodgers,000534-001,StellaChroma - Creative Shots,Closed,,4/3/2024,4/10/2024,Update Status,,pam@stellachroma.com,,,,6335915872
+Bidemi,000535-001,MistakenStudio - 1 Shot,Closed,pick up,4/8/2024,4/15/2024,Update Status,1,contact@mistakenstudio.com,,,,6355540490
+Derek Noonan,000537-001,WHQ - 2 shots - RUSH,Closed,Return,3/29/2024,4/5/2024,Update Status,,derek@worldhqinc.com,rush,,,6351970231
+Accoutning,000538-001,SuperMouth - Additional Imagery,Closed,,,,Update Status,,ap@supermouth.com,,,,6349839967
+John Sullivan,000539-001,GLANBIA PERFORMANCE NUTRITION - Contract,Closed,Return,4/25/2024,5/2/2024,Update Status,41,jsullivan@glanbia.com,,,,6373789908
+Matt Meyer,000540-001,Crane - 7 Shots,Closed,Keep,4/10/2024,4/17/2024,Update Status,7,matthew@crane-usa.com,,,,6355348754
+Jenny Patinkin,000541-001,Jenny Patinkin - 4 shots,Closed,pick up,4/3/2024,4/10/2024,Update Status,4,jenny@jennypatinkin.com,,,,6356511406
+Jessica Pierce,000546-001,STATLab - 9 Shots,Closed,Keep,4/22/2024,4/29/2024,Update Status,9,jpierce@statlab.com,,,,6413056446
+Nicole Vanquaethem,000552-001,GutPersonal - 1 Shot,Closed,Return,4/12/2024,4/19/2024,Update Status,1,nicole@gutpersonal.com,,,,6422758313
+Kelly Waldren,000553-001,OldWhaling - 4 Shots,Closed,Return,4/16/2024,4/23/2024,Update Status,4,kelly@oldwhalingcompany.com,,,,6423130615
+Emma Masotti,000555-001,MicroFiber - 2 Shots,Closed,Keep,4/16/2024,4/23/2024,Update Status,2,emma@microfiberwholesale.com,,,,6439695341
+Michelle Mallette,000557-001,Pure-Skin - 2 Shots,Closed,,,,Update Status,,mmallette1@aol.com,,,,6447070275
+Yasmin Fondeur,000559-001,Yasmin - 10 Shots,Closed,Return,4/29/2024,5/6/2024,Update Status,10,yasfondeur@icloud.com,,,,6446646549
+Yasmin Fondeur,000559-002,Yasmin - 10 Shots,Closed,,,,Update Status,,yasfondeur@icloud.com,,,,6546021121
+Kaitlyn Mahnke,000560-001,Bentgo - 40 Shots - lunch boxes,Closed,Return,4/29/2024,5/6/2024,Update Status,40,kaitlyn.mahnke@pureenrichment.com,rush,,,6457518956
+Charles Cohen,000562-001,JustThrive - 4 Shots,Closed,Keep,4/26/2024,5/3/2024,Update Status,4,charles@justthrivehealth.com,,,,6458031682
+Lauren Grady,000563-001,Nakoma - 14 Shots,Closed,additional shots,4/25/2024,5/2/2024,Update Status,14,lgrady@nakoma.com,,,,6467149989
+Matt Meyer,000564-001,CraneUSA - 7 Shots,Closed,Keep,5/6/2024,5/13/2024,Update Status,7,matthew@crane-usa.com,,,,6467172955
+Tommy Raymus,000565-001,HydraCup - 2 Shots - 3 DAY RUSH,Closed,additional shots,4/23/2024,4/30/2024,Update Status,2,tommy@hydracup.com,rush,,,6481610388
+Daniela Devitt,000569-001,YumBox - 4 Shots,Closed,Return,4/26/2024,5/3/2024,Update Status,4,ddevitt@yumboxlunch.com,,,,6482176017
+Jonathon Spagat,000570-001,Nakoma - 6 Shots,Closed,Return,4/26/2024,5/3/2024,Update Status,6,jspagat@nakoma.com,,,,6501105674
+Micheal Knott,000573-001,CJD Wholesale - 3 Shots,Closed,Keep,4/23/2024,4/30/2024,Update Status,3,info@cjdwholesale.com,,,,6483916581
+Alex Kimerling,000574-001,Hootenanny Games - 5 Shots,Closed,Return,4/26/2024,5/3/2024,Update Status,5,alex@playhootenanny.com,,,,6484218311
+Sharon Pender,000575-001,SkyHawke - 7 Shots,Closed,Return,4/30/2024,5/7/2024,Update Status,8,spender@skyhawke.com,,,,6501681189
+AnnaBelle Yorke,000577-001,ParkerBaby - 6 Shots,Closed,Return,5/1/2024,5/8/2024,Update Status,6,annabelle@parkerbaby.com,,,,6491931701
+Jonathan Gogel,000578-001,Intelligentsia - 5 Shots,Closed,Return,5/2/2024,5/9/2024,Update Status,5,jgogel@intelligentsiacoffee.com,,,,6507369826
+Micheal Knott,000579-001,CJD Wholesale - 15 Shots,Closed,Keep,4/26/2024,5/3/2024,Update Status,15,info@cjdwholesale.com,,,,6509504399
+Keith Gilbert,000581-001,ClearClick - 10 Shots,Closed,Return,5/1/2024,5/8/2024,Update Status,10,keith@clearclicksoftware.com,,,,6511158014
+Jonas,000594-001,CoastalCrew - 2 Shots,Closed,Return,5/6/2024,5/13/2024,Update Status,2,jonas@coastalcrew.com,,,,6546914110
+Karla Dann,20837,OMI - 4 Shots,Closed,Return,2/29/2024,3/7/2024,Update Status,,kdann@omi-industries.com,,,,6127605702
+Fouad Kallamni,20842,Mina,Closed,Return,2/29/2024,3/7/2024,Update Status,,fouad@casablancafoods.com,,,,6058960710
+Annisa Davilla,20995 & 21021,Mielle - 3 GIFs,Closed,,,12/7/2023,Update Status,,adavila@mielleorganics.com,,,,5647249207
+Justin Varn,21099B,Awards4U,Closed,,,12/8/2023,Update Status,,justin.varn@awards4u.com,,,,5656421596
+Krista Schaefer,AlarmGrid_001,AlarmGrid - 313 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,313,krista@alarmgrid.com,,,,5367595154
+Jamie Sherman,Avene_00001,Jamie Sherman - 3 shots,Closed,Return,8/23/2023,8/30/2023,Update Status,3,jamie.sherman@pierre-fabre.com,rush,,,5031631486
+Jamie Sherman,Avene_00002,24 HR Rush - Avene - 2 Shots,Closed,Return,10/19/2023,10/26/2023,Update Status,2,jamie.sherman@pierre-fabre.com,rush,,,5351237667
+Jamie Sherman,Avene_00003,Avene - 11 Shots,Closed,Keep,10/25/2023,11/1/2023,Update Status,11,jamie.sherman@pierre-fabre.com,,,,5351276372
+Jamie Shermn,Avene_00005,Avene - 1 Shot - 24 HR Rush,Closed,Return,10/25/2023,11/1/2023,Update Status,1,,,,,5384597441
+Jamie Sherman,Avene_00006,Avene - 2 Shots - 24 Hr Rush,Closed,Return,12/8/2023,12/15/2023,Update Status,2,jamie.sherman@pierre-fabre.com,rush,,,5621363134
+Jamie Sherman (copy),Avene_00007,Avene - 1 Shot,Closed,Keep,2/1/2024,2/8/2024,Update Status,7,jamie.sherman@pierre-fabre.com,,,,5953078920
+Jamie Sherman,Avene_00008,Avene - 3 Shots,Closed,Keep,2/15/2024,2/22/2024,Update Status,3,jamie.sherman@pierre-fabre.com,,,,5973292711
+Joshua Bookman,Avene_00009,Avene - 5 Shots,Closed,Return,3/5/2024,3/12/2024,Update Status,5,joshua.bookman@pierre-fabre.com,,,,6139882808
+Joshua Bookman,Avene_00010,Avene - 3 Shots,Closed,Return,3/26/2024,4/2/2024,Update Status,3,joshua.bookman@pierre-fabre.com,,,,6259349935
+Joshua Bookman,Avene_00011,Avene - 1 Shots,Closed,Keep,3/28/2024,4/4/2024,Update Status,1,joshua.bookman@pierre-fabre.com,,,,6334685090
+Joshua Bookman,Avene_00012,Avene - 2 Shots,Closed,Keep,4/11/2024,4/18/2024,Update Status,2,joshua.bookman@pierre-fabre.com,,,,6384360992
+Joshua Bookman,Avene_00013,Avene - 1 Shot,Closed,Keep,4/24/2024,5/1/2024,Update Status,1,joshua.bookman@pierre-fabre.com,,,,6445166732
+Joshua Bookman,Avene_00014,Avene -1 Shot,Closed,Keep,4/26/2024,5/3/2024,Update Status,1,joshua.bookman@pierre-fabre.com,,,,6484698971
+Bradshaw Jackson,Bohle_00001,Portals / Bohle - 31 Shots,Closed,Return,12/7/2023,12/14/2023,Update Status,31,bradshaw.lowe@bohle.com,m2m,,,5509211254
+Bradshaw Jackson,Bohle_00002,Bohle - 23 Shots,Closed,Return,12/8/2023,12/15/2023,Update Status,23,bradshaw.lowe@bohle.com,,,,5578604677
+Bradshaw Lowe (copy),Bohle_00003,Bohle - 23 Shots,Closed,Return,1/25/2024,2/1/2024,Update Status,11,bradshaw.lowe@bohle.com,,,,5877594156
+Bradshaw Jackson,Bohle_00004,Bohle - 8 Shots,Closed,Return,1/25/2024,2/1/2024,Update Status,8,bradshaw.lowe@bohle.com,,,,5908047500
+Bradshaw Lowe (copy),Bohle_00005,Bohle - 1 Shots,Closed,Return,2/13/2024,2/20/2024,Update Status,1,bradshaw.lowe@bohle.com,,,,6046573286
+Bradshaw Lowe,Bohle_00006,Bohle - 6 Shots - Reshoots,Closed,Return,5/1/2024,5/8/2024,Update Status,6,bradshaw.lowe@portalshardware.com,,,,6525452188
+Hannah Humphreys,Electrolux_001,Electrolux - 5 Shots,Closed,Keep,12/8/2023,12/15/2023,Update Status,5,hannah.humphreys@electrolux.com,m2m,,,5611014844
+Hannah Humphreys,Electrolux_002,Electrolux - 16 Shots,Closed,Keep,1/23/2024,1/30/2024,Update Status,16,hannah.humphreys@electrolux.com,,,,5801283363
+Hannah Humphreys,Electrolux_003,Electrolux - 12 Shots,Closed,Keep,3/6/2024,3/13/2024,Update Status,12,hannah.humphreys@electrolux.com,,,,6066757722
+Hannah Humphreys,Electrolux_004,Electrolux - 16 Shots,Closed,Keep,2/27/2024,3/5/2024,Update Status,16,hannah.humphreys@electrolux.com,,,,6066788219
+Hannah Humphreys,Electrolux_005,Electrolux - 3 Shots,Closed,Keep,3/6/2024,3/13/2024,Update Status,3,hannah.humphreys@electrolux.com,,,,6076169680
+Hannah Humphreys,Electrolux_006,Electrolux - Digital Order,Closed,Digital,3/18/2024,3/25/2024,Update Status,,hannah.humphreys@electrolux.com,,,,6243129301
+Curt Nichols,Glade_Test_1,Glade - 360 - TEST,Closed,Return,1/23/2024,1/30/2024,Update Status,1,curt@gladegoggles.com,,,,5870450564
+Nina Finan,Harney_00001,Nina Finan - 45 Shots,Closed,Keep,10/6/2023,10/13/2023,Update Status,45,nina.finan@harneyhardware.com,m2m,,,5201387858
+Nina Finan,Harney_00002,Harney Hardware - 6 Shots,Closed,,10/17/2023,10/24/2023,Update Status,6,nina.finan@harneyhardware.com,,,,5226708601
+Nina Finan,Harney_00003,Harney Hardware - 31 shots,Closed,Keep,10/24/2023,10/31/2023,Update Status,31,nina.finan@harneyhardware.com,,,,5306222100
+Nina Finan,Harney_00004,Harney Hardware - 44 Shots,Closed,Keep,12/5/2023,12/12/2023,Update Status,44,nina.finan@harneyhardware.com,,,,5365139255
+Nina Finan,Harney_00005,HarneyHardware - 1 shot - 3 DAY RUSH,Closed,,11/26/2023,12/3/2023,Update Status,1,nina.finan@harneyhardware.com,rush,,,5483810351
+Nina Finan,Harney_00006,HarneyHardware - 4 Shots,Closed,,12/14/2023,12/21/2023,Update Status,4,nina.finan@harneyhardware.com,,,,5550417265
+Nina Finan,Harney_00007,HarneyHardware - 4 Shots,Closed,Keep,1/5/2024,1/12/2024,Update Status,4,nina.finan@harneyhardware.com,,,,5749575512
+Nina Finan,Harney_00008,Harney Hardware - 1 Shots,Closed,Keep,1/24/2024,1/31/2024,Update Status,1,nina.finan@harneyhardware.com,,,,5820085774
+Clayton Dibble (copy) (copy),MA_00001,,Closed,Return,9/18/2023,,Update Status,,,,,,5139847828
+Clayton Dibble,MA_00002,Monica and Andy - 2,Closed,Return,10/6/2023,10/13/2023,Update Status,2,clayton@monicaandandy.com,m2m,,,5233649316
+Clayton Dibble,MA_00003,Monica + Andy - 31 Shots,Closed,Return,11/28/2023,12/5/2023,Update Status,31,clayton@monicaandandy.com,,,,5366499667
+Clayton Dibble,MA_00004,Monica+Andy - 36 Shots,Closed,,12/14/2023,12/21/2023,Update Status,36,clayton@monicaandandy.com,,,,5578680782
+Clayton Dibble,MA_00005,Monica+Andy - 40 Shots,Closed,,1/10/2024,1/17/2024,Update Status,40,clayton@monicaandandy.com,,,,5665999556
+Clayton Dibble,MA_00006,Monica + Andy - 63 Shots,Closed,,1/30/2024,1/30/2024,Update Status,63,clayton@monicaandandy.com,,,,5822070017
+Clayton Dibble,MA_00007,M+A - 62 Shots,Closed,Return,3/1/2024,3/8/2024,Update Status,62,clayton@monicaandandy.com,,,,6029614230
+Clayton Dibble,MA_00008,M+A - 74 shots,Closed,Return,4/10/2024,4/17/2024,Update Status,74,clayton@monicaandandy.com,,,,6139928802
+Annisa Davilla,Mielle_00002,Mielle_Black Friday,Closed,Keep,11/1/2023,11/8/2023,Update Status,,adavila@mielleorganics.com,,,,5433817726
+Annisa Davilla,Mielle_00003,Mielle - 4 Shots + 1 GIF,Closed,Keep,11/13/2023,11/20/2023,Update Status,,adavila@mielleorganics.com,,,,5502847594
+Megan Ferguson,ReneFurterer_00001,Rene Furterer,Closed,Keep,9/18/2023,,Update Status,,,,,,5096486293
+Megan Ferguson,ReneFurterer_00002,Rene Furterer - 1 Shot,Closed,Keep,10/2/2023,,Update Status,1,megan.ferguson@pierre-fabre.com,m2m,,,5210210043
+Megan Ferguson,ReneFurterer_00003,Rene Furterer - 2 Shots,Closed,,12/15/2023,12/22/2023,Update Status,2,megan.ferguson@pierre-fabre.com,,,,5664585235
+Lauren Keefe,RepublicBrands_00001,Republic Brands - Lauren Keefe,Closed,,10/5/2023,,Update Status,3,LKeefe@republicbrands.com,,,,5226783765
+Adrian Bouthot,RinckAdvertising_001,Vaseline - 27 shots + 22 360s,Closed,Keep,11/13/2023,11/20/2023,Update Status,27,adrian@rinckadvertising.com,,,,5421108637
+Rachel Leykind,RLC_002,Rachel Leykind (RLC) -  3 Shots,Closed,,8/23/2023,8/30/2023,Update Status,3,rachel@rachellynnchicago.com,rush,,,5031888206
+Rachel Leykind (copy),RLC_003,Rachel Lynn - 15 Shots,Closed,Return,11/21/2023,11/28/2023,Update Status,17,rachel@rachellynnchicago.com,,,,5491031133
+Rachel Leykind,RLC_004,48 HR RUSH - Rachel Leykind - 13 shots,Closed,Return,11/13/2023,11/20/2023,Update Status,13,rachel@rachellynnchicago.com,rush,,,5485053696
+Rachel Leykind,RLC_005,Rachel Leykind - 13 Shots,Closed,Return,1/25/2024,2/1/2024,Update Status,13,rachel@rachellynnchicago.com,,,,5665854452
+Rachel Leykind,RLC_006,Rachel Lynn Chicago - 9 Shots,Closed,Return,1/26/2024,2/2/2024,Update Status,9,rachel@rachellynnchicago.com,,,,5750225139
+Rachel Leykind,RLC_007,Rachel Leykind - 3 Shots,Closed,Return,1/25/2024,2/1/2024,Update Status,3,rachel@rachellynnchicago.com,,,,5812588097
+Rachel Leykind,RLXCL_001,Rachel Leykind (RLXCL) - 1 Shot,Closed,,8/23/2023,8/23/2023,Update Status,1,rachel@rachellynnchicago.com,rush,,,5031887312
+Rachel Leykind (reshoot),RLXCL_003,Rachel Leykind - 69 Shots,Closed,,9/26/2023,9/29/2023,Update Status,1,rachel@rachellynnchicago.com,,,,5201634323
+Rachel Leykind,RLXCL_004,Rachel Leykind - 66 Shots,Closed,Return,10/26/2023,11/2/2023,Update Status,66,rachel@rachellynnchicago.com,,,,5186034557
+Rachel Leykind,RLXCL_005,Rachel Leykind - 38 shots,Closed,Return,10/12/2023,10/19/2023,Update Status,38,rachel@rachellynnchicago.com,m2m,,,5269810352
+Rachel Leykind,RLXCL_006,Rachel Leykind - 2 Shots - 48 HR RUSH,Closed,Return,10/11/2023,10/18/2023,Update Status,2,rachel@rachellynnchicago.com,"m2m, rush",,,5306559211
+Rachel Leykind,RLXCL_007,Rachel Leykind - 24 Shots,Closed,Return,10/17/2023,10/24/2023,Update Status,24,rachel@rachellynnchicago.com,,,,5306586077
+Rachel Leykind,RLXCL_008,Rush- Rachel Leykind - 9 Shots,Closed,Return,10/16/2023,10/23/2023,Update Status,9,rachel@rachellynnchicago.com,rush,,,5320681800
+Rachel Lekind,RLXCL_009,24 hour rush - 1,Closed,Return,10/24/2023,10/31/2023,Update Status,1,rachel@rachellynnchicago.com,rush,,,5376715086
+Rachel Leykind,RLXCL_010,Rachel Leykind - 54 shots,Closed,Return,11/21/2023,11/28/2023,Update Status,54,rachel@rachellynnchicago.com,,,,5485074803
+Rachel Leykind,RLXCL_011,Rachel Leykind - 16 shots,Closed,Return,12/4/2023,12/11/2023,Update Status,16,rachel@rachellynnchicago.com,,,,5485075787
+Rachel Leykind,RLXCL_012,RLXCL -2 shots -48 hr RUSH,Closed,Return,11/16/2023,11/23/2023,Update Status,2,rachel@rachellynnchicago.com,rush,,,5517090000
+Rachel Leykind,RLXCL_013,Rachel Leykind - 3 Shots - 24 HR RUSH,Closed,,12/19/2023,12/26/2023,Update Status,3,,rush,,,5696448972
+Rachel Leykind,RLXCL_014,RLXCL - 1 Shot - 24 hr,Closed,Return,12/29/2023,1/5/2024,Update Status,1,rachel@rachellynnchicago.com,rush,,,5750225416
+Rachel Leykind,RLXCL_015,RLXCL - 39 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,39,rachel@rachellynnchicago.com,,,,5869790196
+Rachel Leykind,RLXCL_016,RLXCL - 13 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,13,rachel@rachellynnchicago.com,,,,5869790972
+Rachel Leykind,RLXCL_017,Rachel Leykind - 26 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,26,rachel@rachellynnchicago.com,,,,5886520530
+Rachel Leykind,RLXCL_018,Rachel Leykind - 8 Shots - RUSH,Closed,Return,1/22/2024,1/29/2024,Update Status,8,rachel@rachellynnchicago.com,rush,,,5886521219
+Rachel Leykind,RLXCL_019,RLXCL - 1 Shots,Closed,Return,2/6/2024,2/13/2024,Update Status,1,rachel@rachellynnchicago.com,,,,5894248722
+Rachel Leykind,RLXCL_020,RLXCL - 2 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,2,rachel@rachellynnchicago.com,,,,5894248978
+Rachel Leykind,RLXCL_021,RLXCL - 48 Shots,Closed,Return,3/12/2024,3/19/2024,Update Status,48,rachel@rachellynnchicago.com,,,,6166070089
+Rachel Leykind,RLXCL_022,RLXCL - 77 Shots,Closed,Return,3/12/2024,3/19/2024,Update Status,77,rachel@rachellynnchicago.com,,,,6166069230
+Rachel Leykind,RLXCL_024,RLXCL - 20 Shots,Closed,Return,3/21/2024,3/28/2024,Update Status,20,rachel@rachellynnchicago.com,,,,6243700202
+Rachel Leykind,RLXCL_025,RLXCL - 14 Shots,Closed,Return,3/21/2024,3/28/2024,Update Status,14,rachel@rachellynnchicago.com,,,,6243711863
+Rachel Leykind,RLXCL_026,RLXCL - 71 Shots,Closed,Return,3/28/2024,4/4/2024,Update Status,71,rachel@rachellynnchicago.com,,,,6282537642
+Rachel Leykind,RLXCL_027,RLXCL - 10 Shots,Closed,Return,4/9/2024,4/16/2024,Update Status,10,rachel@rachellynnchicago.com,,,,6343673688
+Rachel Leykind,RLXCL_028,RLXCL - 13 Shots,Closed,Return,4/19/2024,4/26/2024,Update Status,13,rachel@rachellynnchicago.com,,,,6447562892
+Rachel Leykind,RLXCL_029,RLXCL - 11 Shots,Closed,Return,4/17/2024,4/24/2024,Update Status,11,rachel@rachellynnchicago.com,,,,6447563483
+Rachel Leykind,RLXCL_030,RLXCL - 9 Shots,Closed,Return,4/19/2024,4/26/2024,Update Status,9,rachel@rachellynnchicago.com,,,,6447564266
+Vanessa Velkes,Spitfire_00001,SpitFireSunglasses - 13 Shots,Closed,Return,11/13/2023,11/20/2023,Update Status,13,contact@spitfiresunglasses.com,,,,5462856297
+Vanessa Velkes,Spitfire_00002,Spitfire - 25 Shot,Closed,Return,1/25/2024,2/1/2024,Update Status,25,contact@spitfiresunglasses.com,,,,5801317196
+Vanessa Velkes,SpitFire_00003,SpitFire - 25 Shots,Closed,Return,1/31/2024,2/7/2024,Update Status,25,contact@spitfiresunglasses.com,,,,5952392004
+Vanessa Velkes,SpitFire_00004,SpitFire - 16 Shots,Closed,Return,2/5/2024,2/12/2024,Update Status,16,contact@spitfiresunglasses.com,,,,5908519719
+Vanessa Velkes,SpitFire_00005,Spitfire - 14 Shots,Closed,Return,2/16/2024,2/23/2024,Update Status,14,contact@spitfiresunglasses.com,,,,6038932273
+Vanessa Velkes,Spitfire_00007,SpitFire - 5 Shots,Closed,Return,4/26/2024,5/3/2024,Update Status,5,contact@spitfiresunglasses.com,,,,6491812098
+Vanessa Velkes,SpitFire_0006,SpitFire - 14 Shots,Closed,Return,4/22/2024,4/29/2024,Update Status,14,contact@spitfiresunglasses.com,,,,6412970334
+Molly Sloat,TraceMinerals_001,Trace Minerals - 3 Shot,Closed,Keep,3/11/2024,3/18/2024,Update Status,3,,,,,6150484542

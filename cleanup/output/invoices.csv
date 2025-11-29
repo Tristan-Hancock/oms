@@ -1,0 +1,512 @@
+id,created_at,invoice_no,amount,email,first_name,last_name,url,date_paid,customer_id,project
+1,2024-05-23 20:43:09,000004-001,,jen@fullcirclehome.com,Jen,Peñaflor,,,90,Full Circle Brands - 11 Shots
+2,2024-05-23 20:43:09,000006-001,,info@cjdwholesale.com,Micheal,Knott,,,76,CJD Wholesale - 26 Shots
+3,2024-05-23 20:43:09,000007-001,,daniela.tesfaie@bbicompany.com,Daniela,Tesfaie,,,44,"BBI, File Types"
+4,2024-05-23 20:43:09,000008-001,,jeff@bostonharbordistillery.com,Jeff,Venuti,,,87,
+5,2024-05-23 20:43:09,000009-002,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,Clear Click Software - 1 Photo
+6,2024-05-23 20:43:09,000010-001,,kmatus@cryodose.com,Kristy,Matus,,,123,BioDermis - 18 Shots
+7,2024-05-23 20:43:09,000011-002,,kelly@oldwhalingcompany.com,Kelly,Waldren,,,120,Old Whaling - 6 Shots
+8,2024-05-23 20:43:09,000012-001,,emily.baltz@odacite.com,Emily,Baltz,,,54,
+9,2024-05-23 20:43:09,000013-001,,business@klaritykosmetics.com,MarQuita,Jones,,,28,Klarity Kosmetics - 1 Rush Fee
+10,2024-05-23 20:43:09,000014-001,,info@comfycubs.com,Mendel,Eichenblatt,,,77,Comfy Cubs - 21095
+11,2024-05-23 20:43:09,000017-001,,kyle@coletticoffee.com,Kyle,Duazo,,,128,
+12,2024-05-23 20:43:09,000018-001,,jaclyn.benigno@weleda.com,Jaclyn,Benigno,,,79,weleda - 20 shots
+13,2024-05-23 20:43:09,000019-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 10 Photos 21097
+14,2024-05-23 20:43:09,000020-001,,yasfondeur@icloud.com,Yasmin,Fondeur,,,199,yasmin - 7 shots
+15,2024-05-23 20:43:09,000021-001,,luna.pang@supermouth.com,Accoutning,,,,136,SuperMouth - Test Shoot
+16,2024-05-23 20:43:09,000022-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,ParkerBaby
+17,2024-05-23 20:43:09,000023-001,,jcbaselli@biocidesystems.com,Juan,Carlos,,,85,Biocide Systems - 16 Shots
+18,2024-05-23 20:43:09,000026-001_1,,paul@zimmermanphoto.com,paul,zimmerman,,,161,
+19,2024-05-23 20:43:09,000027-001,,arw50452@gmail.com,Reese,Wood,,,18,
+20,2024-05-23 20:43:09,000029-001,,katie@littlesaints.com,Katie,Green,,,114,little saints - 8 shots
+21,2024-05-23 20:43:09,000030-001,,apalczynski@omi-industries.com,Amanda,Palczynski,,,16,OMI - 19 Shots
+22,2024-05-23 20:43:09,000031-001,,rebecca@joshrosebrook.com,Rebecca,Loomis,,,169,Josh Rosebrook - 7 Photos
+23,2024-05-23 20:43:09,000031-002,,,,,,,0,
+24,2024-05-23 20:43:09,000034-001,,garmentadhesiveweight@gmail.com,Simone,Magee,,,61,
+25,2024-05-23 20:43:09,000035-001,,alexandra@sudscrub.com,Alexandra,Stack,,,9,SudScrub - Custom Retouching
+26,2024-05-23 20:43:09,000037-001,,meena@amicole.com,Meena,Butler,,,143,
+27,2024-05-23 20:43:09,000038-001,,sales@peachskinsheets.com,Karen,Levine,,,178,Peach Skin Sheets - 9 Shots
+28,2024-05-23 20:43:09,000039-001,,matthew@crane-usa.com,Matt,Meyer,,,142,Crane Baby - 3 Photos
+29,2024-05-23 20:43:09,000040-001,,christinatang@outlook.com,Christina,Tang,,,35,EHFAR Brands - 12 Hue Shifs
+30,2024-05-23 20:43:09,000041-001,,patricia@dellcovespices.com,Patricia,Huffstutter-Beets,,,159,Dell Cove Spice - 10 Shots
+31,2024-05-23 20:43:09,000043-001,,,,,,,0,6 Shots - Nitric Oxide
+32,2024-05-23 20:43:09,000045-001,,,,,,,0,
+33,2024-05-23 20:43:09,000046-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - 6 Shots - Prostate Supp
+34,2024-05-23 20:43:09,000047-001,,kpadenaike@yahoo.com,Keh,Aden,,,125,Keh Aden - Custom Retouching
+35,2024-05-23 20:43:09,000048-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - Magnesium Complex - 6 Shots
+36,2024-05-23 20:43:09,000049-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - Valerian Root - 10 Shots
+37,2024-05-23 20:43:09,000050-002,,captain@captainblankenship.com,Jana,Blankenship,,,29,Jana Blankenship's Project
+38,2024-05-23 20:43:09,000052-001,,karen@essentrahome.com,Karen,Torres,,,113,Essentra Home - 3 Lifestyle Comps
+39,2024-05-23 20:43:09,000053-001,,info@benjhaminoak.com,Rikoh,Benjhamin,,,74,Rikoh Benjhamin - 6 Shots
+40,2024-05-23 20:43:09,000054-001,,,,,,,0,
+41,2024-05-23 20:43:09,000057-001,,patricia@dellcovespices.com,Patricia,Huffstutter-Beets,,,159,DellCoveSpice_TableTop_0823
+42,2024-05-23 20:43:09,000057-002,,patricia@dellcovespices.com,Patricia,Huffstutter-Beets,,,159,DellCoveSpice_TableTop_0823
+43,2024-05-23 20:43:09,000058-001,,kmatus@cryodose.com,Kristy,Matus,,,123,Kristy Matus - 1 Photo
+44,2024-05-23 20:43:09,000059-001,,kelly@oldwhalingcompany.com,Kelly,Waldren,,,120,Kelly Waldren - 5 Shots
+45,2024-05-23 20:43:09,000060-001,,raqi@looray.com,Raquel,Pittman,,,166,Raquel Pittman - 4 Shots
+46,2024-05-23 20:43:09,000061-001,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Krysta Morgan - 7 Shots
+47,2024-05-23 20:43:09,000062-001,,sales@kbshimmer.com,Christina,Rose,,,177,Christina Rose - 9 shots
+48,2024-05-23 20:43:09,000063-001,,john@wearfelicity.com,John,Scannell,,,99,John Scannell - 24 shots
+49,2024-05-23 20:43:09,000064-001,,naomi@mountaingirlessentials.com,Naomi,Murray,,,153,Naomi Murray - 6 Shots
+50,2024-05-23 20:43:09,000065-001,,mrowe@whiteleafprovisions.com,Meghan,Rowe,,,149,Meghan Rowe - 24 Shots
+51,2024-05-23 20:43:09,000066-001,,,,,,,0,
+52,2024-05-23 20:43:09,000067-001,,jaclyn.benigno@weleda.com,Jaclyn,Benigno,,,79,Jaclyn Benigno - 5 Shots
+53,2024-05-23 20:43:09,000069-001,,michelle@saintowen.com,Michelle,Haner,,,147,Michelle Harner - 26 Shots
+54,2024-05-23 20:43:09,000070-001,,emily@bitchstix.com,Emily,Kennerk,,,55,Emily Kennerk's Project
+55,2024-05-23 20:43:09,000072-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - 8 Shots
+56,2024-05-23 20:43:09,000073-001,,whitney.aronoff@gmail.com,Whitney,Aronoff,,,196,Starseed Kitchen
+57,2024-05-23 20:43:09,000074-001,,bianca@maegeorgehomefragrances.com,Bianca,Williams,,,21,Mae And George Home Fragrances - 2 Shots
+58,2024-05-23 20:43:09,000075-001,,nancys@opuslineusa.com,Nancy,Lert,,,152,Nancy Lert - 3 Photos
+59,2024-05-23 20:43:09,000076-001,,jessica@oolibeauty.com,Jessica,Pritchett,,,96,Jessica Pritchett - 1 Photo
+60,2024-05-23 20:43:09,000077-001,,caroline@gladegoggles.com,Caroline,Fletcher,,,31,Caroline Fletcher - 12 Shots
+61,2024-05-23 20:43:09,000077-002,,caroline@gladegoggles.com,Caroline,Fletcher,,,31,Caroline Fletcher - 4 Shots
+62,2024-05-23 20:43:09,000078-001,,givemeglow11@gmail.com,Brandy,Davis,,,63,
+63,2024-05-23 20:43:09,000079-001,,laura@thelaurafootedesignsllc.com,Laura,Foote,,,131,Laura Foote - 29 Shots
+64,2024-05-23 20:43:09,000081-001,,dan@purchaseofficials.com,Dan,Stanley,,,43,Dan Stanley - 4 Shots
+65,2024-05-23 20:43:09,000083-001,,sdoherty@thermoweb.com,Susan,Doherty,,,179,Susan Doherty - 6 Shots
+66,2024-05-23 20:43:09,000084-001,,jaclyn.benigno@weleda.com,Jaclyn,Benigno,,,79,Jaclyn Benigno - 23 Shots
+67,2024-05-23 20:43:09,000085-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - Methylfolate - 6 Shots
+68,2024-05-23 20:43:09,000086-001,,jspagat@nakoma.com,Jonathon,Spagat,,,108,Jonathon Spagat - 11 shots
+69,2024-05-23 20:43:09,000092-001,,dplusbllc@gmail.com,Vivian,Zheng,,,49,
+70,2024-05-23 20:43:09,000093-001,,nathan@dermaclara.com,Nathan,King,,,154,Nathan King's Project
+71,2024-05-23 20:43:09,000094-001,,cheryl@uberlube.com,Cheryl,Sloane,,,34,UberLube - 3 Shots
+72,2024-05-23 20:43:09,000096-001,,lynn@lovemasami.com,Lynn,Power,,,137,Lynn Power - 3 Shots
+73,2024-05-23 20:43:09,000097-001,,popailie23@gmail.com,Adrian,Popa,,,162,Adrian Popa - 360 Spin
+74,2024-05-23 20:43:09,000098-001,,tbrouwer@gmail.com,Tyler,Brouwer,,,188,Tyler Brouwer - 2 Shots
+75,2024-05-23 20:43:09,000102-001,,patricia@dellcovespices.com,Patricia,Huffstutter-Beets,,,159,DellCove_OnModel
+76,2024-05-23 20:43:09,000102-002,,patricia@dellcovespices.com,Patricia,Huffstutter-Beets,,,159,DellCove_OnModel
+77,2024-05-23 20:43:09,000103-001,,hallie@marieveronique.com,Hallie,Overman,,,67,Marie Veronique - 2 Shots
+78,2024-05-23 20:43:09,000104-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,Clear Click Software - 7 Shots
+79,2024-05-23 20:43:09,000106-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - 6 Shots - Ashwagandha
+80,2024-05-23 20:43:09,000109-001,,,,,,,0,
+81,2024-05-23 20:43:09,000111-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - Berberine - 6 Shots
+82,2024-05-23 20:43:09,000112-001,,matthew@crane-usa.com,Matt,Meyer,,,142,Matt Meyer - Crane Baby - 6 Shots
+83,2024-05-23 20:43:09,000113-001,,kyle@coletticoffee.com,Kyle,Duazo,,,128,Kyle Duazo - 12 Shots
+84,2024-05-23 20:43:09,000114-001,,,,,,,0,
+85,2024-05-23 20:43:09,000115-001,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Krysta Morgan - 8 Shots
+86,2024-05-23 20:43:09,000116-001,,laura@thelaurafootedesignsllc.com,Laura,Foote,,,131,Laura Foote - 1 Shot
+87,2024-05-23 20:43:09,000118-001,,,,,,,0,
+88,2024-05-23 20:43:09,000119-001,,daniela.tesfaie@bbicompany.com,Daniela,Tesfaie,,,44,BBI - 892 Shots
+89,2024-05-23 20:43:09,000122-001,,daniela@benedetta.com,Daniela,,,,45,Daniela Benedetta - 3 Shots
+90,2024-05-23 20:43:09,000125-001,,paul@zimmermanphoto.com,paul,zimmerman,,,161,shot direction confirmation
+91,2024-05-23 20:43:09,000126-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,Parker Baby - 2 Shots
+92,2024-05-23 20:43:09,000128-001,,hello@dermalessentials.com,Anne,Lee,,,70,
+93,2024-05-23 20:43:09,000129-001,,gina@g-sleeve.com,Gina,Santosuosso,,,62,G Sleeve - 7 Shots
+94,2024-05-23 20:43:09,000130-001,,kelli.hobbs@sophiaglobal.com,Kelli,Hobbs,,,118,Sophia Global - 2 Shots
+95,2024-05-23 20:43:09,000131-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,Parker Baby - 6 Shots
+96,2024-05-23 20:43:09,000132-001,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Poppy & Pout - 9 Shots
+97,2024-05-23 20:43:09,000133-001,,raqi@looray.com,Raquel,Pittman,,,166,Looray - Raquel Pittman - 1 Shot
+98,2024-05-23 20:43:09,000134-001,,jadams1433@sbcglobal.net,Jeffrey,Adams,,,80,SBC Global - 5 shots
+99,2024-05-23 20:43:09,000135-001,,jess@furyou.com,Jess,Campbell,,,94,Fur You - 5 Shots
+100,2024-05-23 20:43:09,000136-001,,jeffrey@h2obottles.com,Jeffrey,Quirin,,,89,H2O Bottles - 3 Shots
+101,2024-05-23 20:43:09,000137-001,,evelyn@marineandvine.com,Evelyn,Ginossi,,,58,Marine and Vine - 6 shots
+102,2024-05-23 20:43:09,000138-001,,rprinzing@zinggreen.com,Ryan,Prinzing,,,174,Ryan Prinzing
+103,2024-05-23 20:43:09,000139-001,,kyle@coletticoffee.com,Kyle,Duazo,,,128,Coletti - 5 shots
+104,2024-05-23 20:43:09,000140-001,,matthew@crane-usa.com,Matt,Meyer,,,142,Crane USA - Advanced Retouching
+105,2024-05-23 20:43:09,000141-001,,carolyn@earthpak.com,Carolyn,Johnson,,,32,EarthPak- Johnson - Legacy - 10 Shots
+106,2024-05-23 20:43:09,000146-002,,matt@nocoldfeet.co,Matt,McNamara,,,141,NoColdFeet - Creative Project
+107,2024-05-23 20:43:09,000147-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,Clear Click Software - 6 Shots
+108,2024-05-23 20:43:09,000148-001,,jspagat@nakoma.com,Jonathon,Spagat,,,108,Jonathon Spagat - 1 Shot
+109,2024-05-23 20:43:09,000149-001,,nancys@opuslineusa.com,Nancy,Lert,,,152,Opus Line USA - 1 Shot
+110,2024-05-23 20:43:09,000150-001,,charles@justthrivehealth.com,Charles,Cohen,,,33,Charles Cohen - 8 Shots
+111,2024-05-23 20:43:09,000151-001,,jeff@newyorkfirst.com,Jeffrey,Turback,,,88,New York First - 2 Shots
+112,2024-05-23 20:43:09,000154-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - 6 Shots - RUSH
+113,2024-05-23 20:43:09,000155-001,,givemeglow11@gmail.com,Brandy,Davis,,,63,Give Me Glow - 28 Shots
+114,2024-05-23 20:43:09,000156-002,,matthew@crane-usa.com,Matt,Meyer,,,142,Crane Baby - 16 Shots
+115,2024-05-23 20:43:09,000157-001,,charles@justthrivehealth.com,Charles,Cohen,,,33,Just Thrive Health - 4 Shots
+116,2024-05-23 20:43:09,000158-001,,pam@nutribiotic.com,Pamela,Kane,,,157,Nutribiotic - 24 Shots
+117,2024-05-23 20:43:09,000159-001,,laurel@laurelskin.com,Laurel,Shaffer,,,132,Laurel Skin - 3 Shots
+118,2024-05-23 20:43:09,000162-001,,jose.bascaran@gmail.com,Jose,Bascaran,,,102,Jose Bascaran - 4 Shots
+119,2024-05-23 20:43:09,000163-001,,accounting@360cookware.com,Beth,Hurley,,,4,360 Cookware- 1 GIF
+120,2024-05-23 20:43:09,000163-002,,accounting@360cookware.com,Beth,Hurley,,,4,360 Cookware - 1 Shot 3 day Rush
+121,2024-05-23 20:43:09,000164-001,,tommy@hydracup.com,Tommy,Raymus,,,194,Hydracup -2 Shots
+122,2024-05-23 20:43:09,000165-001,,powderhoundproducts@gmail.com,Scott,Usher,,,163,Powderhound Products - 5 Shots
+123,2024-05-23 20:43:09,000166-001,,jay@side-sling.com,Jay,McGinnis,,,84,Jay McGinnis - Side Sling - 4 Shots
+124,2024-05-23 20:43:09,000167-001,,accounting@bohle.com,Bohle,,,,5,Bohle - 20 Shots
+125,2024-05-23 20:43:09,000168-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 6 Shots
+126,2024-05-23 20:43:09,000169-001,,rejuvaminerals@rejuvaminerals.com,Brenda,Hyre,,,170,Rejuva Minerals - 2 Shots + 3 Hue Shifts
+127,2024-05-23 20:43:09,000170-001,,james@ullowine.com,James,Kornacki,,,81,James Kornacki's Ullo Project
+128,2024-05-23 20:43:09,000171-001,,lyric@herotravelsupply.com,Lyric,Fergusson,,,138,Hero Travel Supply- 22 Shots
+129,2024-05-23 20:43:09,000172-001,,kyle@coletticoffee.com,Kyle,Duazo,,,128,Kyle Duazo - Coletti - 8 Shots
+130,2024-05-23 20:43:09,000173-001,,susanjambi25@gmail.com,Susan,Njambi,,,184,Susan Mjambi - 42 Shots
+131,2024-05-23 20:43:09,000174-001,,laura@henneorganics.com,Laura,Xiao,,,130,Laura Xiao - Henne Organics - 2 Shots
+132,2024-05-23 20:43:09,000179-001,,arw50452@gmail.com,Reese,Wood,,,18,Reese Wood - Doublewood - 6 Shots
+133,2024-05-23 20:43:09,000184-001,,nancys@opuslineusa.com,Nancy,Lert,,,152,Opus Line USA - 2 Shots
+134,2024-05-23 20:43:09,000185-001,,julia@juliafailey.com,Julia,Failey,,,110,Julia Failey - 9 Shots
+135,2024-05-23 20:43:09,000186-001,,patrick@fragoutflavor.com,Patrick,Flynn,,,160,Frag Out Flavor - 1 Shot
+136,2024-05-23 20:43:09,000187-001,,angelas@lifeharmonyenergies.com,Angela,Swanson,,,11,LifeHarmonyEnergies - 360s
+137,2024-05-23 20:43:09,000188-001,,business@klaritykosmetics.com,MarQuita,Jones,,,28,3 day rush Klarity Kosmetics - 2 Shots
+138,2024-05-23 20:43:09,000189-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,ClearClick - 6 Shots
+139,2024-05-23 20:43:09,000190-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 10 Shots
+140,2024-05-23 20:43:09,000193-001,,jess@rvlskincare.com,Jess,Meisel,,,95,RVLSkincare
+141,2024-05-23 20:43:09,000194-001,,jeff@newyorkfirst.com,Jeffrey,Turback,,,88,NYFirst - 6 Shots
+142,2024-05-23 20:43:09,000196-001,,carolyn@earthpak.com,Carolyn,Johnson,,,32,EarthPak - 3 Shots
+143,2024-05-23 20:43:09,000197-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 6 Shots
+144,2024-05-23 20:43:09,000199-001,,sales@peachskinsheets.com,Karen,Levine,,,178,PeachSkinSheets - 7 Shots
+145,2024-05-23 20:43:09,000200-001,,john@wearfelicity.com,John,Scannell,,,99,3 Day Rush Wear Felicity - 10 Shots
+146,2024-05-23 20:43:09,000200-002,,john@wearfelicity.com,John,Scannell,,,99,Wear Felicity - 14 Shots
+147,2024-05-23 20:43:09,000200-003,,john@wearfelicity.com,John,Scannell,,,99,Wear Felicity - 17 Shots
+148,2024-05-23 20:43:09,000201-001,,christinatang@outlook.com,Christina,Tang,,,35,EHFAR Brands - 10 Shots
+149,2024-05-23 20:43:09,000202-001,,kiersten@megababebeauty.com,Kiersten,Smith,,,122,RUSH - MegaBabe - 2 Shots
+150,2024-05-23 20:43:09,000203-001,,hallie@marieveronique.com,Hallie,Overman,,,67,Marie Veronique - Digital Project
+151,2024-05-23 20:43:09,000204-001,,jonas@coastalcrew.com,Jonas,,,,101,Coastal Crew - 3 Shots
+152,2024-05-23 20:43:09,000205-001,,jcrotty@ccrane.com,Jessica,Crotty,,,86,Crane - 5 Lifestyle Shots
+153,2024-05-23 20:43:09,000206-001,,pam@nutribiotic.com,Pamela,Kane,,,157,NutriBiotic - 2 Shots
+154,2024-05-23 20:43:09,000207-001,,jaclyn.benigno@weleda.com,Jaclyn,Benigno,,,79,Weleda - 4 Shots
+155,2024-05-23 20:43:09,000208-001,,crissy@goodsport.com,Crissy,Lasasso,,,41,GoodSport - 39 Shots
+156,2024-05-23 20:43:09,000209-001,,sales@peachskinsheets.com,Karen,Levine,,,178,PeachSkinSheets - 3 Shots
+157,2024-05-23 20:43:09,000210-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 6 Shots
+158,2024-05-23 20:43:09,000211-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 10 Shots
+159,2024-05-23 20:43:09,000212-001,,laura@thelaurafootedesignsllc.com,Laura,Foote,,,131,LauraFooteDesigns - 7 Shots
+160,2024-05-23 20:43:09,000213-001,,sales@kbshimmer.com,Christina,Rose,,,177,KBShimmer - 9 Shots
+161,2024-05-23 20:43:09,000214-001,,john@wearfelicity.com,John,Scannell,,,99,WearFelicity - 7 Shots
+162,2024-05-23 20:43:09,000215-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,ClearClick - 7 Shots
+163,2024-05-23 20:43:09,000217-001,,meena@amicole.com,Meena,Butler,,,143,AmiCole - 16 Swatches
+164,2024-05-23 20:43:09,000218-001,,jspagat@nakoma.com,Jonathon,Spagat,,,108,Nakoma - 4 Shots
+165,2024-05-23 20:43:09,000219-001,,garmentadhesiveweight@gmail.com,Simone,Magee,,,61,DressDowns - 1 Shot
+166,2024-05-23 20:43:09,000221-001,,julia@juliafailey.com,Julia,Failey,,,110,Julia Failey - 2 Shots
+167,2024-05-23 20:43:09,000222-001,,caroline@gladegoggles.com,Caroline,Fletcher,,,31,GladeGoggles - 4 Shots
+168,2024-05-23 20:43:09,000223-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,Tallslim Tees - 8 Shots - Hue shifts
+169,2024-05-23 20:43:09,000224-001,,angelas@lifeharmonyenergies.com,Angela,Swanson,,,11,LifeHarmonyEnergies - 5 Shots
+170,2024-05-23 20:43:09,000226-001,,jess@furyou.com,Jess,Campbell,,,94,FurYou - reshoot
+171,2024-05-23 20:43:09,000228-001,,kelly@oldwhalingcompany.com,Kelly,Waldren,,,120,OldWhaling - 9 Shots
+172,2024-05-23 20:43:09,000229-001,,matthew@crane-usa.com,Matt,Meyer,,,142,Crane Baby - 6 Shots
+173,2024-05-23 20:43:09,000230-001,,jess@rvlskincare.com,Jess,Meisel,,,95,RLVSkincare - 2 Shots
+174,2024-05-23 20:43:09,000231-001,,kelli.hobbs@sophiaglobal.com,Kelli,Hobbs,,,118,Sophia Global - 3 Shots
+175,2024-05-23 20:43:09,000232-001,,lyric@herotravelsupply.com,Lyric,Fergusson,,,138,HeroTravelSupply - 1 Shot
+176,2024-05-23 20:43:09,000233-001,,jasmin@beautylabscosmetics.com,JASMIN,,,,83,beautylabscosmetics - 4 Shots
+177,2024-05-23 20:43:09,000234-001,,yasfondeur@icloud.com,Yasmin,Fondeur,,,199,Yasmin Fondeur - 2 Shots
+178,2024-05-23 20:43:09,000235-001,,rlee@simvergence.com,Richard,Lee,,,172,Simvergence - 8 Shots
+179,2024-05-23 20:43:09,000236-001,,hallie@marieveronique.com,Hallie,Overman,,,67,MarieVeronique - 3 Shots
+180,2024-05-23 20:43:09,000237-001,,brad@portlandbeebalm.com,Brad,Swift,,,23,Portland Bee Balm - 12 Shots
+181,2024-05-23 20:43:09,000238-001,,katie@littlesaints.com,Katie,Green,,,114,Little Saints - 8 Shots
+182,2024-05-23 20:43:09,000247-001,,matthew@crane-usa.com,Matt,Meyer,,,142,CraneBaby - 13 Shots
+183,2024-05-23 20:43:09,000248-001,,hallie@marieveronique.com,Hallie,Overman,,,67,MarieVeronique - DIGITAL Order
+184,2024-05-23 20:43:09,000249-001,,patricia@dellcovespices.com,Patricia,Huffstutter-Beets,,,159,Dell Cove Spice - 2 Shots + 360 Spin
+185,2024-05-23 20:43:09,000250-001,,john@wearfelicity.com,John,Scannell,,,99,Wear Felicity - 14 Shots
+186,2024-05-23 20:43:09,000251-001,,brandon@brandinitoffee.com,Brandon,Weimer,,,26,RUSH-BrandiniToffee - 9 Shots
+187,2024-05-23 20:43:09,000252-001,,info@marushka.com,Becky,,,,78,Marushka - 6 Shots
+188,2024-05-23 20:43:09,000253-001,,amber.scinto@sono1420.com,Amber,Scinto,,,10,Sono1420 - 6 Shots
+189,2024-05-23 20:43:09,000255-001,,ian@cruiserframes.com,Ian,Wagner,,,73,CruiserLines - 23 Shots
+190,2024-05-23 20:43:09,000256-001,,hyunjoo.albrecht@sintogourmet.com,Hyunjoo,Albrecht,,,72,Sinto Gourmet - 13 Shots
+191,2024-05-23 20:43:09,000257-001,,laura@thelaurafootedesignsllc.com,Laura,Foote,,,131,Laura Foote Designs - 1 Shot
+192,2024-05-23 20:43:09,000258-001,,jess@furyou.com,Jess,Campbell,,,94,Fur - 5 Shots
+193,2024-05-23 20:43:09,000259-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 8 Shots
+194,2024-05-23 20:43:09,000260-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 6 Shots - 3 DAY RUSH
+195,2024-05-23 20:43:09,000261-001,,greta@merzapothecary.com,Greta,Honold,,,65,KOBO Candles - 8 Shots
+196,2024-05-23 20:43:09,000262-001,,jonas@coastalcrew.com,Jonas,,,,101,Coastal Crew - 1 Shot - Rush
+197,2024-05-23 20:43:09,000263-001,,gmanghani@jeanrish.com,Gunjan,Manghani,,,64,Arlyn Creative Projects - 24 Shots
+198,2024-05-23 20:43:09,000265-001,,vesta@fragrantisle.com,Vesta,Davidson,,,195,"Fragrant Isle, 1 Shot"
+199,2024-05-23 20:43:09,000266-001,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Poppy&Pout - 30 Shots
+200,2024-05-23 20:43:09,000267-002,,sean.lester@bluewolfcleaner.com,Danny,,,,180,BlueWolfCleaner - 50 Shots
+201,2024-05-23 20:43:09,000268-001,,aballines@jarvislighting.com,Arturo,Ballines,,,3,Jarvis - 12 Shots
+202,2024-05-23 20:43:09,000270-001,,greta@merzapothecary.com,Greta,Honold,,,65,KOBO Candles - 9 Shots
+203,2024-05-23 20:43:09,000271-001,,nadya@viktormichael.com,Nadya,Kozlova,,,151,Viktor Michael - 4 Shots
+204,2024-05-23 20:43:09,000272-001,,hallie@marieveronique.com,Hallie,Overman,,,67,Marie Veronique - Digital RUSH Project
+205,2024-05-23 20:43:09,000273-001,,arsafeguard@gmail.com,Andrew,Rattie,,,17,Seller Safeguard - 4 Shots
+206,2024-05-23 20:43:09,000274-001,,jrappe@synergycreative.net,Jess,Rappe,,,107,Synergy Creative - 8 Shots
+207,2024-05-23 20:43:09,000275-001,,hallie@marieveronique.com,Hallie,Overman,,,67,MarieVeronique - Digital Order
+208,2024-05-23 20:43:09,000277-001,,hallie@marieveronique.com,Hallie,Overman,,,67,MarieVeronique - Digital Project - RUSH
+209,2024-05-23 20:43:09,000279-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 4 Shots
+210,2024-05-23 20:43:09,000280-001,,haught123@aol.com,Ryan,Haught,,,69,QuietBookClub - 2 Shots
+211,2024-05-23 20:43:09,000281-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 6 Shots
+212,2024-05-23 20:43:09,000282-001,,apalczynski@omi-industries.com,Amanda,Palczynski,,,16,OMI Industries - 360 Spin
+213,2024-05-23 20:43:09,000283-001,,jen@fullcirclehome.com,Jen,Peñaflor,,,90,RUSH- FullCircleHome - 4 Shots
+214,2024-05-23 20:43:09,000284-001,,daniela.tesfaie@bbicompany.com,Daniela,Tesfaie,,,44,BBI - 6 Shots
+215,2024-05-23 20:43:09,000285-001,,emma@microfiberwholesale.com,Emma,Masotti,,,57,MicroFiber Wholesale - 4 Shots
+216,2024-05-23 20:43:09,000290-001,,daniela.tesfaie@bbicompany.com,Daniela,Tesfaie,,,44,BBI - 6 Shot - 24 Hr Rush
+217,2024-05-23 20:43:09,000295-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 8 Shots
+218,2024-05-23 20:43:09,000296-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 5 Shots
+219,2024-05-23 20:43:09,000297-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,Clear Click Software - 11 Shots
+220,2024-05-23 20:43:09,000298-001,,kelli.klamet@sophiaglobal.com,Kelli,Klamet,,,119,RUSH - Sophia Global - 17 Shots
+221,2024-05-23 20:43:09,000299-001,,angelas@lifeharmonyenergies.com,Angela,Swanson,,,11,LifeHarmonyEnergies - 5 360s
+222,2024-05-23 20:43:09,000300-001,,richelle@pureenrichment.com,Richelle,Goodloe,,,171,Bentgo - 16 Shots
+223,2024-05-23 20:43:09,000301-001,,caroline@gladegoggles.com,Caroline,Fletcher,,,31,Glade Goggles - 20 Shots
+224,2024-05-23 20:43:09,000302-001,,ryan@hurricanegolf.com,Ryan,Armour,,,176,Sub70 Golf
+225,2024-05-23 20:43:09,000303-001,,email@theforeverrose.com,Noah,,,,53,TheForeverRose - 9 Shots
+226,2024-05-23 20:43:09,000304-001,,blewis@aspengreen.com,Brandon,Lewis,,,22,Aspen Greens - 12 Shots
+227,2024-05-23 20:43:09,000305-001,,info@brigittebeautebeverlyhills.com,JACKY,BEASSE,,,75,BrigitteBeaute - 2 Shots
+228,2024-05-23 20:43:09,000306-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 6 Shots
+229,2024-05-23 20:43:09,000307-001,,rprinzing@zinggreen.com,Ryan,Prinzing,,,174,ZingGreen - 3 Shots
+230,2024-05-23 20:43:09,000308-001,,apalczynski@omi-industries.com,Amanda,Palczynski,,,16,OMI-Industries - 2 Shots
+231,2024-05-23 20:43:09,000309-001,,kessara.dhana@linneaandco.com,Kessara,Dhana,,,121,LINNEA - 4 Shots
+232,2024-05-23 20:43:09,000310-001,,rachel@premierpapertube.com,Rachel,Lankford,,,164,PremiumPaperTube - 20 Shots
+233,2024-05-23 20:43:09,000311-001,,cole@alliedcycleworks.com,Cole,Tininenko,,,38,AlliedCycleWorks - 5 Shots
+234,2024-05-23 20:43:09,000312-001,,johnny@zandzdc.com,Johnny,Dubbaneh,,,100,Za'Atar - Creative Project
+235,2024-05-23 20:43:09,000313-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 16 Shots
+236,2024-05-23 20:43:09,000314-001,,karen@essentrahome.com,Karen,Torres,,,113,EssentraHome - 6 Shots
+237,2024-05-23 20:43:09,000315-001,,bianca@maegeorgehomefragrances.com,Bianca,Williams,,,21,Mae & George - 2 Shots
+238,2024-05-23 20:43:09,000316-001,,jaclyn.benigno@weleda.com,Jaclyn,Benigno,,,79,Weleda - 37 Shots
+239,2024-05-23 20:43:09,000317-001,,michelle@saintowen.com,Michelle,Haner,,,147,SaintOwen - 8 Shots
+240,2024-05-23 20:43:09,000318-001,,gmanghani@jeanrish.com,Gunjan,Manghani,,,64,JeanRish - 1 Shot
+241,2024-05-23 20:43:09,000319-001,,annia.spahr@albea-group.com,Annia,Spahr,,,14,Albea - 1 Shot
+242,2024-05-23 20:43:09,000320-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 6 Shots
+243,2024-05-23 20:43:09,000321-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 6 Shots (Psyllium Husk)
+244,2024-05-23 20:43:09,000322-001,,kelli.klamet@sophiaglobal.com,Kelli,Klamet,,,119,SophiaGlobal - 5 Shots RUSH
+245,2024-05-23 20:43:09,000325-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood - 10 Shots (B Complex)
+246,2024-05-23 20:43:09,000326-001,,taulbee.matthew@gmail.com,Matthew,Taulbee,,,187,VT Advantec - 20 Shots
+247,2024-05-23 20:43:09,000327-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 2 Shots
+248,2024-05-23 20:43:09,000328-001,,kmatus@nuancemedical.com,Kristy,Matus,,,124,Nuance Medical - 2 Shots
+249,2024-05-23 20:43:09,000332-001,,rbierstick@gmail.com,Ryan,,,,168,BierStix - 4 Shots
+250,2024-05-23 20:43:09,000333-001,,sales@peachskinsheets.com,Karen,Levine,,,178,PeachSkinSheets - 13 Shots
+251,2024-05-23 20:43:09,000334-001,,apalczynski@omi-industries.com,Amanda,Palczynski,,,16,OMI - Advanced Files
+252,2024-05-23 20:43:09,000335-001,,wholesale@victorydancefoods.com,Jennifer,Mccarthy,,,197,Victory Foods - 1 Rush Shot
+253,2024-05-23 20:43:09,000336-001,,jeff@newyorkfirst.com,Jeffrey,Turback,,,88,NYFirst - 4 Shots
+254,2024-05-23 20:43:09,000341-001,,tim@jeanpaulusa.com,Tim,Jean,,,190,JeanPaul - 14 Shots
+255,2024-05-23 20:43:09,000342-001,,curt@gladegoggles.com,Curt,Nichols,,,42,Glade Goggles - 12 Shots
+256,2024-05-23 20:43:09,000343-001,,drayton@kobocandles.com,Drayton,,,,50,KOBO - 30 Shots
+257,2024-05-23 20:43:09,000344-001,,apalczynski@omi-industries.com,Amanda,Palczynski,,,16,OMI - 2 Shots
+258,2024-05-23 20:43:09,000345-001,,nathan@dermaclara.com,Nathan,King,,,154,DermaClara - 2 Shots
+259,2024-05-23 20:43:09,000346-001,,shelby@gutpersonal.com,shelby,meyer,,,181,GutPersonal - 1 Shot
+260,2024-05-23 20:43:09,000349-002,,raultorres.rt@hotmail.com,Raul,Torres,,,167,Siltora Corp - 18 Shots
+261,2024-05-23 20:43:09,000350-001,,fouad@casablancafoods.com,Fouad,Kallamni,,,59,Mina - 4 Shots
+262,2024-05-23 20:43:09,000351-001,,msomenek@dicksondata.com,Marcy,Somenek,,,150,DicksonData - 16 Shots
+263,2024-05-23 20:43:09,000352-001,,nancys@opuslineusa.com,Nancy,Lert,,,152,OpusLineUSA - 2 Shots
+264,2024-05-23 20:43:09,000356-001,,joy@ninnico.com,Joy,Williams,,,105,NinniCo - 12 Shots
+265,2024-05-23 20:43:09,000359-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 6 Shots
+266,2024-05-23 20:43:09,000360-001,,jspagat@nakoma.com,Jonathon,Spagat,,,108,RitDye - 2 Shots
+267,2024-05-23 20:43:09,000362-001,,brandon@brandinitoffee.com,Brandon,Weimer,,,26,Brandini Toffee - 4 Shots
+268,2024-05-23 20:43:09,000363-001,,rlee@simvergencecom.onmicrosoft.com,Richard,Lee,,,173,Simvergence - 1 Shot
+269,2024-05-23 20:43:09,000364-001,,mg10tortillas@gmail.com,Diego,Armendaiz,,,146,Mama Grande Tortilla Factory - 1 Shot
+270,2024-05-23 20:43:09,000365-001,,sales@peachskinsheets.com,Karen,Levine,,,178,PeachSkinSheets - 1 Shot
+271,2024-05-23 20:43:09,000366-001,,curt@gladegoggles.com,Curt,Nichols,,,42,GladeGoggles - 24 Shots
+272,2024-05-23 20:43:09,000367-001,,takeda@atlasworldusa.com,Yori,Takeda,,,185,AtlasWorldwide - 2 Shots
+273,2024-05-23 20:43:09,000368-001,,rprinzing@zinggreen.com,Ryan,Prinzing,,,174,ZingGreen - 4 Shots
+274,2024-05-23 20:43:09,000369-001,,christinatang@outlook.com,Christina,Tang,,,35,EHFAR Brand - 1 Shot
+275,2024-05-23 20:43:09,000370-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 6 Shots
+276,2024-05-23 20:43:09,000371-001,,arw50452@gmail.com,Reese,Wood,,,18,Double Wood -  8 Shots - reshoot
+277,2024-05-23 20:43:09,000375-001,,wolanowski@yahoo.com,Marek,Wolanowski,,,198,StamperCheese - 1 Shot - 24 HR Rush
+278,2024-05-23 20:43:09,000377-001,,karen@essentrahome.com,Karen,Torres,,,113,EssentraHome - 3 Shots
+279,2024-05-23 20:43:09,000378-001,,laura@thelaurafootedesignsllc.com,Laura,Foote,,,131,LauraFooteDesign - 35 Shots
+280,2024-05-23 20:43:09,000379-001,,gmanghani@jeanrish.com,Gunjan,Manghani,,,64,JeanRish - 6 Shots
+281,2024-05-23 20:43:09,000380-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,ParkerBaby - 2 Shots
+282,2024-05-23 20:43:09,000383-001,,josh@ranavat.com,JOSHUA,JONES,,,103,RANAVAT - 1 Shot
+283,2024-05-23 20:43:09,000385-001,,wolanowski@yahoo.com,Marek,Wolanowski,,,198,StamperCheese - Digital Project
+284,2024-05-23 20:43:09,000386-001,,shelby@gutpersonal.com,shelby,meyer,,,181,GutPersonal - 3 Shots
+285,2024-05-23 20:43:09,000387-001,,amber.scinto@sono1420.com,Amber,Scinto,,,10,Sono1420 - 5 Shots - Rushed
+286,2024-05-23 20:43:09,000388-001,,sales@peachskinsheets.com,Karen,Levine,,,178,PeachSkinSheets - 12 Shots
+287,2024-05-23 20:43:09,000390-001,,liz@coatcheckchicago.com,Elizabeth,Williams,,,135,CoatCheckChicago - 1 Photo
+288,2024-05-23 20:43:09,000392-001,,debra@procoreproducts.com,Debra,Dougherty,,,47,ProCore Products - 16 Shots
+289,2024-05-23 20:43:09,000393-001,,ddevitt@yumboxlunch.com,Daniela,Devitt,,,46,YumLunchBox - 13 shots
+290,2024-05-23 20:43:09,000394-001,,msomenek@dicksondata.com,Marcy,Somenek,,,150,DicksonData - 1 Shot
+291,2024-05-23 20:43:09,000395-001,,liz@coatcheckchicago.com,Elizabeth,Williams,,,135,CoatCheckChicago - DIGITAL PROJECT
+292,2024-05-23 20:43:09,000396-001,,rejuvaminerals@rejuvaminerals.com,Brenda,Hyre,,,170,Rejuva Minerals - 1 Shot
+293,2024-05-23 20:43:09,000397-001,,tim@stockmfgco.com,Tim,Tierney,,,193,STOCK - 9 Shots
+294,2024-05-23 20:43:09,000398-001,,jadams1433@sbcglobal.net,Jeffrey,Adams,,,80,Montrose Colors - 5 Shots
+295,2024-05-23 20:43:09,000400-001,,terratalia.jewelry@gmail.com,Brittany,Beck,,,189,Terra & Talia - Creative Photography
+296,2024-05-23 20:43:09,000401-001,,jennifer_kolanek@takarabio.com,,,,,92,TakaraBio - 16 Shots
+297,2024-05-23 20:43:09,000403-001,,tommy@hydracup.com,Tommy,Raymus,,,194,Hydracup - 1 shot 3 day Rush
+298,2024-05-23 20:43:09,000404-001,,curt@gladegoggles.com,Curt,Nichols,,,42,GladeGoggles - 12 Shots
+299,2024-05-23 20:43:09,000405-001,,arw50452@gmail.com,Reese,Wood,,,18,DoubleWood - 10 Shots
+300,2024-05-23 20:43:09,000406-001,,kelly@oldwhalingcompany.com,Kelly,Waldren,,,120,OldWhaling - 3 Shots
+301,2024-05-23 20:43:09,000407-001,,annabelle@tallslimtees.com,Annabelle,Yorke,,,13,TallSlimTees - 3 Shots
+302,2024-05-23 20:43:09,000408-001,,taulbee.matthew@gmail.com,Matthew,Taulbee,,,187,VT Advantec - DIGITAL
+303,2024-05-23 20:43:09,000417-001,,bd@pharmvista.com,Rita,Brown,,,19,PharmaVisita - 7
+304,2024-05-23 20:43:09,000418-001,,charles@justthrivehealth.com,Charles,Cohen,,,33,JustThrive - 4 shots
+305,2024-05-23 20:43:09,000420-001,,aarvanitakis@winixinc.com,Adam,Arvanitakis,,,2,Winix -103
+306,2024-05-23 20:43:09,000421-001,,brandon@brandinitoffee.com,Brandon,Weimer,,,26,Brandini Toffee - 2 Shots
+307,2024-05-23 20:43:09,000426-001,,jenny@jennypatinkin.com,Jenny,Patinkin,,,93,Jenny Patinkin - 3 Shots
+308,2024-05-23 20:43:09,000427-001,,arw50452@gmail.com,Reese,Wood,,,18,Urolithin A - 6 photos
+309,2024-05-23 20:43:09,000428-001,,jkreblin@gmail.com,Julie,Kreblin,,,98,Julie Kreblin's Project - 1
+310,2024-05-23 20:43:09,000430-001,,jess@furyou.com,Jess,Campbell,,,94,Fur LLC - 5 shots
+311,2024-05-23 20:43:09,000431-001,,shelby@gutpersonal.com,shelby,meyer,,,181,GutPersonal - 32 Shots
+312,2024-05-23 20:43:09,000431-002,,shelby@gutpersonal.com,shelby,meyer,,,181,GutPersonal - 1 Shot
+313,2024-05-23 20:43:09,000433-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 2 Shots
+314,2024-05-23 20:43:09,000434-001,,sales@kbshimmer.com,Christina,Rose,,,177,KBShimmer - 9 Shots
+315,2024-05-23 20:43:09,000435-001,,emily.baltz@odacite.com,Emily,Baltz,,,54,Odacite - 9
+316,2024-05-23 20:43:09,000436-001,,charles@justthrivehealth.com,Charles,Cohen,,,33,JustThrive - 4 Shots
+317,2024-05-23 20:43:09,000437-001,,beth@freshieandzero.com,Beth,Lawrence,,,20,Freshie&Zero - 13 Shots
+318,2024-05-23 20:43:09,000438-001,,support@armanaproductions.com,Derek,Gifford,,,183,ArmanaProductions - 1 Test Shot
+319,2024-05-23 20:43:09,000439-001,,adrian@rinckadvertising.com,Adrian,Bouthot,,,7,"RinckAdvertising - 6, 360s"
+320,2024-05-23 20:43:09,000440-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,ClearClick - 8 Shots
+321,2024-05-23 20:43:09,000441-001,,carly@carlyjuliasellsstuff.com,Carly,Mulvenna,,,30,Carly Julia Sells Stuff - Creative Project
+322,2024-05-23 20:43:09,000442-001,,ftcteam@foxtradingco.com,Shauna,Miller,,,60,FoxTrading - 3 Shots
+323,2024-05-23 20:43:09,000443-001,,charles@justthrivehealth.com,Charles,Cohen,,,33,JustThrive - 4 Shots
+324,2024-05-23 20:43:09,000444-001,,kyle@coletticoffee.com,Kyle,Duazo,,,128,ColettiCoffee - 14 Shots
+325,2024-05-23 20:43:09,000445-001,,kessara.dhana@linneaandco.com,Kessara,Dhana,,,121,LINNEA - 5 Shots - RUSH
+326,2024-05-23 20:43:09,000446-001,,kelli.klamet@sophiaglobal.com,Kelli,Klamet,,,119,SophiaGlobal - 11 Shots - RUSH
+327,2024-05-23 20:43:09,000447-001,,rprinzing@zinggreen.com,Ryan,Prinzing,,,174,Drankful LLC Products - Videography
+328,2024-05-23 20:43:09,000448-001,,kchong@aspengreen.com,Kyle,Chong,,,115,AspenGreen - 7 Shots
+329,2024-05-23 20:43:09,000448-002,,kchong@aspengreen.com,Kyle,Chong,,,115,AspenGreen - 16 Shots
+330,2024-05-23 20:43:09,000453-001,,cjohnson@ososupplyco.com,Casey,Johnson,,,36,OSOSupply - Add on Legacy 20851
+331,2024-05-23 20:43:09,000454-001,,richelle@pureenrichment.com,Richelle,Goodloe,,,171,Bentgo - 40 Shots
+332,2024-05-23 20:43:09,000456-001,,tommy@hydracup.com,Tommy,Raymus,,,194,Hydracup - 2 shots
+333,2024-05-23 20:43:09,000457-001,,kaitlyn.mahnke@pureenrichment.com,Kaitlyn,Mahnke,,,112,Bentgo - 20 shots
+334,2024-05-23 20:43:09,000458-001,,tim@pennyroyalstudio.com,Tim,Foster,,,192,PennyRoyal - 5 Shots
+335,2024-05-23 20:43:09,000459-001,,amber.scinto@sono1420.com,Amber,Scinto,,,10,Sono1420 - 4 Shots - RUSH
+336,2024-05-23 20:43:09,000460-001,,jrappe@synergycreative.net,Jess,Rappe,,,107,Synergy Creative - 6 Shots
+337,2024-05-23 20:43:09,000462-001,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Poppy & Pout - 22 Shots
+338,2024-05-23 20:43:09,000462-002,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Krysta Morgan - 9 Shots
+339,2024-05-23 20:43:09,000463-001,,kelli.klamet@sophiaglobal.com,Kelli,Klamet,,,119,Sophia Global - 2 Shots - RUSH
+340,2024-05-23 20:43:09,000464-001,,emily.baltz@odacite.com,Emily,Baltz,,,54,Odacite - 4 Shots
+341,2024-05-23 20:43:09,000467-001,,madbunnycoffee@gmail.com,Darryn,Wu,,,139,MadBunnyCoffee - 4 Shots
+342,2024-05-23 20:43:09,000469-001,,kdann@omi-industries.com,Karla,Dann,,,116,OMI - 360s
+343,2024-05-23 20:43:09,000470-001,,carly@carlyjuliasellsstuff.com,Carly,Mulvenna,,,30,Carly Sells Stuff - 4 Creative Shots
+344,2024-05-23 20:43:09,000471-001,,cjohnson@ososupplyco.com,Casey,Johnson,,,36,OSO Supply - 6 Shots
+345,2024-05-23 20:43:09,000472-001,,kelli.klamet@sophiaglobal.com,Kelli,Klamet,,,119,Sophia Global - 3 Shots - RUSH
+346,2024-05-23 20:43:09,000473-001,,emily@bitchstix.com,Emily,Kennerk,,,55,BitchStix - 10 Shots
+347,2024-05-23 20:43:09,000474-001,,christinatang@outlook.com,Christina,Tang,,,35,EHFAR - 10 Shots
+348,2024-05-23 20:43:09,000475-001,,megan@gladeoptics.com,Megan,Gustafson,,,145,Glade - 360s
+349,2024-05-23 20:43:09,000476-001,,emma@microfiberwholesale.com,Emma,Masotti,,,57,MicroFiber Wholesale - 11 Shots
+350,2024-05-23 20:43:09,000477-001,,hello@glucandle.co,Regina,Muhammad,,,71,GluCandle - 1 Shot
+351,2024-05-23 20:43:09,000480-001,,brian.bulgatz@gmail.com,Brian,Bulgatz,,,27,HPC Optics - 8 Shots
+352,2024-05-23 20:43:09,000481-001,,manager@treelinecheese.com,John,Murphy,,,140,TreeLine Cheese - 22 Shots
+353,2024-05-23 20:43:09,000483-001,,jenny@jennypatinkin.com,Jenny,Patinkin,,,93,JennyPatinkin - 13 Shots
+354,2024-05-23 20:43:09,000489-001,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - February 2024 Invoice
+355,2024-05-23 20:43:09,000491-001,,jgogel@intelligentsiacoffee.com,Jonathan,Gogel,,,97,Intelligentsia - 12 Shots
+356,2024-05-23 20:43:09,000492-001,,egfishburne@zingzang.com,E.G.,Fishburne,,,52,ZingZang - 27 Shots
+357,2024-05-23 20:43:09,000493-001,,tim@pennyroyalstudio.com,Tim,Foster,,,192,PennyRoyalStudio - 1 Shot
+358,2024-05-23 20:43:09,000494-001,,josh@ranavat.com,JOSHUA,JONES,,,103,RANAVAT - 2 Shots
+359,2024-05-23 20:43:09,000495-001,,larry@wujufoods.com,Larry,Wu,,,129,WUJU LLC -6 Shots
+360,2024-05-23 20:43:09,000496-001,,jrappe@synergycreative.net,Jess,Rappe,,,107,SynergyCreative - 4 Shots
+361,2024-05-23 20:43:09,000497-001,,tamara@tamarassugar.com,Tamara,Anderson,,,186,TamaraSugar - 6 Shots
+362,2024-05-23 20:43:09,000498-001,,nicole@gutpersonal.com,Nicole,Vanquaethem,,,155,GutPersonal - 1 Shot
+363,2024-05-23 20:43:09,000499-001,,daniela.tesfaie@bbicompany.com,Daniela,Tesfaie,,,44,"BBI - $1,515"
+364,2024-05-23 20:43:09,000500-001,,nancys@opuslineusa.com,Nancy,Lert,,,152,OpusLineUSA - 2 shots
+365,2024-05-23 20:43:09,000505-001,,nicole@gutpersonal.com,Nicole,Vanquaethem,,,155,GutPersonal - 1 Shot
+366,2024-05-23 20:43:09,000506-001,,emma@microfiberwholesale.com,Emma,Masotti,,,57,MicroFiber - 2 Shots
+367,2024-05-23 20:43:09,000508-001,,drew@gladeoptics.com,Drew,Weingart,,,51,Glade Goggles - 16 Shots
+368,2024-05-23 20:43:09,000509-001,,lguerringue@gmail.com,Lee,Guerringue,,,134,Surrup - 12 Shots
+369,2024-05-23 20:43:09,000510-001,,info@benjhaminoak.com,Rikoh,Benjhamin,,,74,Benjhamin Oak - 1 Shot
+370,2024-05-23 20:43:09,000512-001,,matthew@crane-usa.com,Matt,Meyer,,,142,CraneUSA - 1 Shot
+371,2024-05-23 20:43:09,000513-001,,emily@moringaconnect.com,Emily,Cunningham,,,56,MoringaConnect - 1 Shot
+372,2024-05-23 20:43:09,000515-001,,emma@microfiberwholesale.com,Emma,Masotti,,,57,MicroFiber - 8 Shots
+373,2024-05-23 20:43:09,000516-001,,hailey@siennanaturals.com,Hailey,Porter,,,66,Sienna Naturals - 2 Shots
+374,2024-05-23 20:43:09,000517-001,,krysta@poppyandpout.com,Krysta,Morgan,,,127,Poppy&Pout - 5 Shots
+375,2024-05-23 20:43:09,000519-001,,tim@liftednaturals.com,Tim,Hall,,,191,Lifted Naturals - 1 Shot
+376,2024-05-23 20:43:09,000520-001,,jeni@rescueflats.com,Jeni,Mundy,,,91,RescueFlats - 4 Shots
+377,2024-05-23 20:43:09,000521-001,,jenny@jennypatinkin.com,Jenny,Patinkin,,,93,Jenny Patinkin - 1 Shot
+378,2024-05-23 20:43:09,000522-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 1 shot - RUSH
+379,2024-05-23 20:43:09,000525-001,,pam@stellachroma.com,Pam,Rodgers,,,158,StellaChroma - 5 Shots
+380,2024-05-23 20:43:09,000526-001,,sales@kbshimmer.com,Christina,Rose,,,177,KBShimmer - 7 Shots
+381,2024-05-23 20:43:09,000527-001,,egfishburne@zingzang.com,E.G.,Fishburne,,,52,ZingZang - 9 Shots
+382,2024-05-23 20:43:09,000528-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,ParkerBaby - 8 Shots
+383,2024-05-23 20:43:09,000529-001,,captain@captainblankenship.com,Jana,Blankenship,,,29,CaptainBlakenship - 2 shots
+384,2024-05-23 20:43:09,000530-001,,annia.spahr@albea-group.com,Annia,Spahr,,,14,Albea - 2 Shots
+385,2024-05-23 20:43:09,000531-001,,nicole@gutpersonal.com,Nicole,Vanquaethem,,,155,GutPersonal - 1 shot
+386,2024-05-23 20:43:09,000532-001,,ryan@golfsub70.com,Ryan,Armour,,,175,GolfSub70 - 6 Shots
+387,2024-05-23 20:43:09,000534-001,,pam@stellachroma.com,Pam,Rodgers,,,158,StellaChroma - Creative Shots
+388,2024-05-23 20:43:09,000535-001,,contact@mistakenstudio.com,Bidemi,,,,39,MistakenStudio - 1 Shot
+389,2024-05-23 20:43:09,000537-001,,derek@worldhqinc.com,Derek,Noonan,,,48,WHQ - 2 shots - RUSH
+390,2024-05-23 20:43:09,000538-001,,ap@supermouth.com,Accoutning,,,,15,SuperMouth - Additional Imagery
+391,2024-05-23 20:43:09,000539-001,,jsullivan@glanbia.com,John,Sullivan,,,109,GLANBIA PERFORMANCE NUTRITION - Contract
+392,2024-05-23 20:43:09,000540-001,,matthew@crane-usa.com,Matt,Meyer,,,142,Crane - 7 Shots
+393,2024-05-23 20:43:09,000541-001,,jenny@jennypatinkin.com,Jenny,Patinkin,,,93,Jenny Patinkin - 4 shots
+394,2024-05-23 20:43:09,000546-001,,jpierce@statlab.com,Jessica,Pierce,,,106,STATLab - 9 Shots
+395,2024-05-23 20:43:09,000552-001,,nicole@gutpersonal.com,Nicole,Vanquaethem,,,155,GutPersonal - 1 Shot
+396,2024-05-23 20:43:09,000553-001,,kelly@oldwhalingcompany.com,Kelly,Waldren,,,120,OldWhaling - 4 Shots
+397,2024-05-23 20:43:09,000555-001,,emma@microfiberwholesale.com,Emma,Masotti,,,57,MicroFiber - 2 Shots
+398,2024-05-23 20:43:09,000557-001,,mmallette1@aol.com,Michelle,Mallette,,,148,Pure-Skin - 2 Shots
+399,2024-05-23 20:43:09,000559-001,,yasfondeur@icloud.com,Yasmin,Fondeur,,,199,Yasmin - 10 Shots
+400,2024-05-23 20:43:09,000559-002,,yasfondeur@icloud.com,Yasmin,Fondeur,,,199,Yasmin - 10 Shots
+401,2024-05-23 20:43:09,000560-001,,kaitlyn.mahnke@pureenrichment.com,Kaitlyn,Mahnke,,,112,Bentgo - 40 Shots - lunch boxes
+402,2024-05-23 20:43:09,000562-001,,charles@justthrivehealth.com,Charles,Cohen,,,33,JustThrive - 4 Shots
+403,2024-05-23 20:43:09,000563-001,,lgrady@nakoma.com,Lauren,Grady,,,133,Nakoma - 14 Shots
+404,2024-05-23 20:43:09,000564-001,,matthew@crane-usa.com,Matt,Meyer,,,142,CraneUSA - 7 Shots
+405,2024-05-23 20:43:09,000565-001,,tommy@hydracup.com,Tommy,Raymus,,,194,HydraCup - 2 Shots - 3 DAY RUSH
+406,2024-05-23 20:43:09,000569-001,,ddevitt@yumboxlunch.com,Daniela,Devitt,,,46,YumBox - 4 Shots
+407,2024-05-23 20:43:09,000570-001,,jspagat@nakoma.com,Jonathon,Spagat,,,108,Nakoma - 6 Shots
+408,2024-05-23 20:43:09,000573-001,,info@cjdwholesale.com,Micheal,Knott,,,76,CJD Wholesale - 3 Shots
+409,2024-05-23 20:43:09,000574-001,,alex@playhootenanny.com,Alex,Kimerling,,,8,Hootenanny Games - 5 Shots
+410,2024-05-23 20:43:09,000575-001,,spender@skyhawke.com,Sharon,Pender,,,182,SkyHawke - 7 Shots
+411,2024-05-23 20:43:09,000577-001,,annabelle@parkerbaby.com,AnnaBelle,Yorke,,,12,ParkerBaby - 6 Shots
+412,2024-05-23 20:43:09,000578-001,,jgogel@intelligentsiacoffee.com,Jonathan,Gogel,,,97,Intelligentsia - 5 Shots
+413,2024-05-23 20:43:09,000579-001,,info@cjdwholesale.com,Micheal,Knott,,,76,CJD Wholesale - 15 Shots
+414,2024-05-23 20:43:09,000581-001,,keith@clearclicksoftware.com,Keith,Gilbert,,,117,ClearClick - 10 Shots
+415,2024-05-23 20:43:09,000594-001,,jonas@coastalcrew.com,Jonas,,,,101,CoastalCrew - 2 Shots
+416,2024-05-23 20:43:09,20837,,kdann@omi-industries.com,Karla,Dann,,,116,OMI - 4 Shots
+417,2024-05-23 20:43:09,20842,,fouad@casablancafoods.com,Fouad,Kallamni,,,59,Mina
+418,2024-05-23 20:43:09,20995 & 21021,,adavila@mielleorganics.com,Annisa,Davilla,,,6,Mielle - 3 GIFs
+419,2024-05-23 20:43:09,21099B,,justin.varn@awards4u.com,Justin,Varn,,,111,Awards4U
+420,2024-05-23 20:43:09,AlarmGrid_001,,krista@alarmgrid.com,Krista,Schaefer,,,126,AlarmGrid - 313 Shots
+421,2024-05-23 20:43:09,Avene_00001,,jamie.sherman@pierre-fabre.com,Jamie,Sherman,,,82,Jamie Sherman - 3 shots
+422,2024-05-23 20:43:09,Avene_00002,,jamie.sherman@pierre-fabre.com,Jamie,Sherman,,,82,24 HR Rush - Avene - 2 Shots
+423,2024-05-23 20:43:09,Avene_00003,,jamie.sherman@pierre-fabre.com,Jamie,Sherman,,,82,Avene - 11 Shots
+424,2024-05-23 20:43:09,Avene_00005,,,,,,,0,Avene - 1 Shot - 24 HR Rush
+425,2024-05-23 20:43:09,Avene_00006,,jamie.sherman@pierre-fabre.com,Jamie,Sherman,,,82,Avene - 2 Shots - 24 Hr Rush
+426,2024-05-23 20:43:09,Avene_00007,,jamie.sherman@pierre-fabre.com,Jamie,Sherman,,,82,Avene - 1 Shot
+427,2024-05-23 20:43:09,Avene_00008,,jamie.sherman@pierre-fabre.com,Jamie,Sherman,,,82,Avene - 3 Shots
+428,2024-05-23 20:43:09,Avene_00009,,joshua.bookman@pierre-fabre.com,Joshua,Bookman,,,104,Avene - 5 Shots
+429,2024-05-23 20:43:09,Avene_00010,,joshua.bookman@pierre-fabre.com,Joshua,Bookman,,,104,Avene - 3 Shots
+430,2024-05-23 20:43:09,Avene_00011,,joshua.bookman@pierre-fabre.com,Joshua,Bookman,,,104,Avene - 1 Shots
+431,2024-05-23 20:43:09,Avene_00012,,joshua.bookman@pierre-fabre.com,Joshua,Bookman,,,104,Avene - 2 Shots
+432,2024-05-23 20:43:09,Avene_00013,,joshua.bookman@pierre-fabre.com,Joshua,Bookman,,,104,Avene - 1 Shot
+433,2024-05-23 20:43:09,Avene_00014,,joshua.bookman@pierre-fabre.com,Joshua,Bookman,,,104,Avene -1 Shot
+434,2024-05-23 20:43:09,Bohle_00001,,bradshaw.lowe@bohle.com,Bradshaw,Jackson,,,24,Portals / Bohle - 31 Shots
+435,2024-05-23 20:43:09,Bohle_00002,,bradshaw.lowe@bohle.com,Bradshaw,Jackson,,,24,Bohle - 23 Shots
+436,2024-05-23 20:43:09,Bohle_00003,,bradshaw.lowe@bohle.com,Bradshaw,Jackson,,,24,Bohle - 23 Shots
+437,2024-05-23 20:43:09,Bohle_00004,,bradshaw.lowe@bohle.com,Bradshaw,Jackson,,,24,Bohle - 8 Shots
+438,2024-05-23 20:43:09,Bohle_00005,,bradshaw.lowe@bohle.com,Bradshaw,Jackson,,,24,Bohle - 1 Shots
+439,2024-05-23 20:43:09,Bohle_00006,,bradshaw.lowe@portalshardware.com,Bradshaw,Lowe,,,25,Bohle - 6 Shots - Reshoots
+440,2024-05-23 20:43:09,Electrolux_001,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - 5 Shots
+441,2024-05-23 20:43:09,Electrolux_002,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - 16 Shots
+442,2024-05-23 20:43:09,Electrolux_003,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - 12 Shots
+443,2024-05-23 20:43:09,Electrolux_004,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - 16 Shots
+444,2024-05-23 20:43:09,Electrolux_005,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - 3 Shots
+445,2024-05-23 20:43:09,Electrolux_006,,hannah.humphreys@electrolux.com,Hannah,Humphreys,,,68,Electrolux - Digital Order
+446,2024-05-23 20:43:09,Glade_Test_1,,curt@gladegoggles.com,Curt,Nichols,,,42,Glade - 360 - TEST
+447,2024-05-23 20:43:09,Harney_00001,,nina.finan@harneyhardware.com,Nina,Finan,,,156,Nina Finan - 45 Shots
+448,2024-05-23 20:43:09,Harney_00002,,nina.finan@harneyhardware.com,Nina,Finan,,,156,Harney Hardware - 6 Shots
+449,2024-05-23 20:43:09,Harney_00003,,nina.finan@harneyhardware.com,Nina,Finan,,,156,Harney Hardware - 31 shots
+450,2024-05-23 20:43:09,Harney_00004,,nina.finan@harneyhardware.com,Nina,Finan,,,156,Harney Hardware - 44 Shots
+451,2024-05-23 20:43:09,Harney_00005,,nina.finan@harneyhardware.com,Nina,Finan,,,156,HarneyHardware - 1 shot - 3 DAY RUSH
+452,2024-05-23 20:43:09,Harney_00006,,nina.finan@harneyhardware.com,Nina,Finan,,,156,HarneyHardware - 4 Shots
+453,2024-05-23 20:43:09,Harney_00007,,nina.finan@harneyhardware.com,Nina,Finan,,,156,HarneyHardware - 4 Shots
+454,2024-05-23 20:43:09,Harney_00008,,nina.finan@harneyhardware.com,Nina,Finan,,,156,Harney Hardware - 1 Shots
+455,2024-05-23 20:43:09,MA_00001,,,,,,,0,
+456,2024-05-23 20:43:09,MA_00002,,clayton@monicaandandy.com,Clayton,Dibble,,,37,Monica and Andy - 2
+457,2024-05-23 20:43:09,MA_00003,,clayton@monicaandandy.com,Clayton,Dibble,,,37,Monica + Andy - 31 Shots
+458,2024-05-23 20:43:09,MA_00004,,clayton@monicaandandy.com,Clayton,Dibble,,,37,Monica+Andy - 36 Shots
+459,2024-05-23 20:43:09,MA_00005,,clayton@monicaandandy.com,Clayton,Dibble,,,37,Monica+Andy - 40 Shots
+460,2024-05-23 20:43:09,MA_00006,,clayton@monicaandandy.com,Clayton,Dibble,,,37,Monica + Andy - 63 Shots
+461,2024-05-23 20:43:09,MA_00007,,clayton@monicaandandy.com,Clayton,Dibble,,,37,M+A - 62 Shots
+462,2024-05-23 20:43:09,MA_00008,,clayton@monicaandandy.com,Clayton,Dibble,,,37,M+A - 74 shots
+463,2024-05-23 20:43:09,Mielle_00002,,adavila@mielleorganics.com,Annisa,Davilla,,,6,Mielle_Black Friday
+464,2024-05-23 20:43:09,Mielle_00003,,adavila@mielleorganics.com,Annisa,Davilla,,,6,Mielle - 4 Shots + 1 GIF
+465,2024-05-23 20:43:09,ReneFurterer_00001,,,,,,,0,Rene Furterer
+466,2024-05-23 20:43:09,ReneFurterer_00002,,megan.ferguson@pierre-fabre.com,Megan,Ferguson,,,144,Rene Furterer - 1 Shot
+467,2024-05-23 20:43:09,ReneFurterer_00003,,megan.ferguson@pierre-fabre.com,Megan,Ferguson,,,144,Rene Furterer - 2 Shots
+468,2024-05-23 20:43:09,RepublicBrands_00001,,LKeefe@republicbrands.com,Lauren,Keefe,,,1,Republic Brands - Lauren Keefe
+469,2024-05-23 20:43:09,RinckAdvertising_001,,adrian@rinckadvertising.com,Adrian,Bouthot,,,7,Vaseline - 27 shots + 22 360s
+470,2024-05-23 20:43:09,RLC_002,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind (RLC) -  3 Shots
+471,2024-05-23 20:43:09,RLC_003,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Lynn - 15 Shots
+472,2024-05-23 20:43:09,RLC_004,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,48 HR RUSH - Rachel Leykind - 13 shots
+473,2024-05-23 20:43:09,RLC_005,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 13 Shots
+474,2024-05-23 20:43:09,RLC_006,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Lynn Chicago - 9 Shots
+475,2024-05-23 20:43:09,RLC_007,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 3 Shots
+476,2024-05-23 20:43:09,RLXCL_001,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind (RLXCL) - 1 Shot
+477,2024-05-23 20:43:09,RLXCL_003,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 69 Shots
+478,2024-05-23 20:43:09,RLXCL_004,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 66 Shots
+479,2024-05-23 20:43:09,RLXCL_005,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 38 shots
+480,2024-05-23 20:43:09,RLXCL_006,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 2 Shots - 48 HR RUSH
+481,2024-05-23 20:43:09,RLXCL_007,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 24 Shots
+482,2024-05-23 20:43:09,RLXCL_008,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rush- Rachel Leykind - 9 Shots
+483,2024-05-23 20:43:09,RLXCL_009,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,24 hour rush - 1
+484,2024-05-23 20:43:09,RLXCL_010,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 54 shots
+485,2024-05-23 20:43:09,RLXCL_011,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 16 shots
+486,2024-05-23 20:43:09,RLXCL_012,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL -2 shots -48 hr RUSH
+487,2024-05-23 20:43:09,RLXCL_013,,,,,,,0,Rachel Leykind - 3 Shots - 24 HR RUSH
+488,2024-05-23 20:43:09,RLXCL_014,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 1 Shot - 24 hr
+489,2024-05-23 20:43:09,RLXCL_015,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 39 Shots
+490,2024-05-23 20:43:09,RLXCL_016,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 13 Shots
+491,2024-05-23 20:43:09,RLXCL_017,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 26 Shots
+492,2024-05-23 20:43:09,RLXCL_018,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,Rachel Leykind - 8 Shots - RUSH
+493,2024-05-23 20:43:09,RLXCL_019,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 1 Shots
+494,2024-05-23 20:43:09,RLXCL_020,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 2 Shots
+495,2024-05-23 20:43:09,RLXCL_021,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 48 Shots
+496,2024-05-23 20:43:09,RLXCL_022,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 77 Shots
+497,2024-05-23 20:43:09,RLXCL_024,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 20 Shots
+498,2024-05-23 20:43:09,RLXCL_025,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 14 Shots
+499,2024-05-23 20:43:09,RLXCL_026,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 71 Shots
+500,2024-05-23 20:43:09,RLXCL_027,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 10 Shots
+501,2024-05-23 20:43:09,RLXCL_028,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 13 Shots
+502,2024-05-23 20:43:09,RLXCL_029,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 11 Shots
+503,2024-05-23 20:43:09,RLXCL_030,,rachel@rachellynnchicago.com,Rachel,Leykind,,,165,RLXCL - 9 Shots
+504,2024-05-23 20:43:09,Spitfire_00001,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,SpitFireSunglasses - 13 Shots
+505,2024-05-23 20:43:09,Spitfire_00002,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,Spitfire - 25 Shot
+506,2024-05-23 20:43:09,SpitFire_00003,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,SpitFire - 25 Shots
+507,2024-05-23 20:43:09,SpitFire_00004,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,SpitFire - 16 Shots
+508,2024-05-23 20:43:09,SpitFire_00005,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,Spitfire - 14 Shots
+509,2024-05-23 20:43:09,Spitfire_00007,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,SpitFire - 5 Shots
+510,2024-05-23 20:43:09,SpitFire_0006,,contact@spitfiresunglasses.com,Vanessa,Velkes,,,40,SpitFire - 14 Shots
+511,2024-05-23 20:43:09,TraceMinerals_001,,,,,,,0,Trace Minerals - 3 Shot
